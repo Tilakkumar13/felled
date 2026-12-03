@@ -1,0 +1,588 @@
+{
+ "updated": "2026-12-03T20:49:00Z",
+ "days": 120,
+ "count": 48,
+ "sources": [
+  {
+   "name": "Mongabay",
+   "kind": "journalism",
+   "feeds": [
+    "https://news.mongabay.com/feed",
+    "https://news.mongabay.com/?s=illegal+deforestation&feed=rss2",
+    "https://news.mongabay.com/?s=land+grabbing&feed=rss2",
+    "https://news.mongabay.com/?s=illegal+mining&feed=rss2"
+   ]
+  },
+  {
+   "name": "InfoAmazonia",
+   "kind": "journalism",
+   "feeds": [
+    "https://infoamazonia.org/en/feed/"
+   ]
+  },
+  {
+   "name": "InSight Crime",
+   "kind": "journalism",
+   "feeds": [
+    "https://insightcrime.org/feed/",
+    "https://insightcrime.org/topic/environmental-crime/feed/"
+   ]
+  },
+  {
+   "name": "OCCRP",
+   "kind": "journalism",
+   "feeds": [
+    "https://www.occrp.org/en/feed"
+   ]
+  },
+  {
+   "name": "ICIJ",
+   "kind": "journalism",
+   "feeds": [
+    "https://www.icij.org/feed/"
+   ]
+  },
+  {
+   "name": "Repórter Brasil",
+   "kind": "journalism",
+   "feeds": [
+    "https://reporterbrasil.org.br/feed/",
+    "https://reporterbrasil.org.br/?s=desmatamento+ilegal&feed=rss2",
+    "https://reporterbrasil.org.br/?s=grilagem&feed=rss2",
+    "https://reporterbrasil.org.br/?s=garimpo&feed=rss2"
+   ]
+  },
+  {
+   "name": "Sumaúma",
+   "kind": "journalism",
+   "feeds": [
+    "https://sumauma.com/en/feed/",
+    "https://sumauma.com/en/?s=illegal+deforestation&feed=rss2",
+    "https://sumauma.com/en/?s=land+grabbing&feed=rss2",
+    "https://sumauma.com/en/?s=illegal+mining&feed=rss2"
+   ]
+  },
+  {
+   "name": "((o))eco",
+   "kind": "journalism",
+   "feeds": [
+    "https://www.oeco.org.br/feed/",
+    "https://www.oeco.org.br/?s=desmatamento+ilegal&feed=rss2",
+    "https://www.oeco.org.br/?s=grilagem&feed=rss2",
+    "https://www.oeco.org.br/?s=garimpo&feed=rss2"
+   ]
+  },
+  {
+   "name": "Amazônia Real",
+   "kind": "journalism",
+   "feeds": [
+    "https://amazoniareal.com.br/feed/",
+    "https://amazoniareal.com.br/?s=desmatamento+ilegal&feed=rss2",
+    "https://amazoniareal.com.br/?s=grilagem&feed=rss2",
+    "https://amazoniareal.com.br/?s=garimpo&feed=rss2"
+   ]
+  },
+  {
+   "name": "Dialogue Earth",
+   "kind": "journalism",
+   "feeds": [
+    "https://dialogue.earth/en/feed/",
+    "https://dialogue.earth/en/?s=illegal+deforestation&feed=rss2",
+    "https://dialogue.earth/en/?s=land+grabbing&feed=rss2",
+    "https://dialogue.earth/en/?s=illegal+mining&feed=rss2"
+   ]
+  },
+  {
+   "name": "Amazon Watch",
+   "kind": "ngo",
+   "feeds": [
+    "https://amazonwatch.org/feed",
+    "https://amazonwatch.org/?s=illegal+deforestation&feed=rss2",
+    "https://amazonwatch.org/?s=land+grabbing&feed=rss2",
+    "https://amazonwatch.org/?s=illegal+mining&feed=rss2"
+   ]
+  },
+  {
+   "name": "Forest Trends",
+   "kind": "ngo",
+   "feeds": [
+    "https://www.forest-trends.org/feed/",
+    "https://www.forest-trends.org/?s=illegal+deforestation&feed=rss2",
+    "https://www.forest-trends.org/?s=land+grabbing&feed=rss2",
+    "https://www.forest-trends.org/?s=illegal+mining&feed=rss2"
+   ]
+  },
+  {
+   "name": "Mighty Earth",
+   "kind": "ngo",
+   "feeds": [
+    "https://mightyearth.org/feed/",
+    "https://mightyearth.org/?s=illegal+deforestation&feed=rss2",
+    "https://mightyearth.org/?s=land+grabbing&feed=rss2",
+    "https://mightyearth.org/?s=illegal+mining&feed=rss2"
+   ]
+  },
+  {
+   "name": "Rainforest Foundation US",
+   "kind": "ngo",
+   "feeds": [
+    "https://www.rainforestfoundation.org/feed/"
+   ]
+  },
+  {
+   "name": "Greenpeace International",
+   "kind": "ngo",
+   "feeds": [
+    "https://www.greenpeace.org/international/feed/"
+   ]
+  },
+  {
+   "name": "Survival International",
+   "kind": "ngo",
+   "feeds": [
+    "https://www.survivalinternational.org/news.rss"
+   ]
+  },
+  {
+   "name": "Human Rights Watch",
+   "kind": "ngo",
+   "feeds": [
+    "https://www.hrw.org/rss/news"
+   ]
+  }
+ ],
+ "leads": [
+  {
+   "source": "((o))eco",
+   "kind": "journalism",
+   "title": "Incêndios no Pará estão ligados à grilagem e ao desmatamento ilegal, aponta MPF",
+   "url": "https://oeco.org.br/salada-verde/incendios-no-para-estao-ligados-a-grilagem-e-ao-desmatamento-ilegal-aponta-mpf/",
+   "date": "2026-12-03",
+   "brief": "Órgão entra com ação civil pública responsabiliza União, governo estadual e 28 municípios pela falta de resposta articulada às queimadas e pede indenização de R$ 200 milhões",
+   "text": "Incêndios no Pará estão ligados à grilagem e ao desmatamento ilegal, aponta MPF Órgão entra com ação civil pública responsabiliza União, governo estadual e 28 municípios pela falta de resposta articulada às queimadas e pede indenização de R$ 200 milhões"
+  },
+  {
+   "source": "Amazon Watch",
+   "kind": "ngo",
+   "title": "Amazon Fires Threaten Indigenous Territories as Communities Denounce Deliberate Burning by Land Grabbers",
+   "url": "https://amazonwatch.org/news/2026/1203-amazon-fires-threaten-indigenous-territories-as-communities-denounce-deliberate-burning-by-land-grabbers",
+   "date": "2026-12-03",
+   "brief": "“Our territories are in chaos, houses are burning, there's a massive fire in the territory, and we need to evacuate people from the fire zones.\"",
+   "text": "Amazon Fires Threaten Indigenous Territories as Communities Denounce Deliberate Burning by Land Grabbers “Our territories are in chaos, houses are burning, there's a massive fire in the territory, and we need to evacuate people from the fire zones.\" The post Amazon Fires Threaten Indigenous Territories as Communities Denounce Deliberate Burning by Land Grabbers first appeared on Amazon Watch ."
+  },
+  {
+   "source": "InfoAmazonia",
+   "kind": "journalism",
+   "title": "The pirates of the Amazon: chasing drug hauls and sowing terror",
+   "url": "https://infoamazonia.org/en/2026/12/02/the-pirates-of-the-amazon-chasing-drug-hauls-and-sowing-terror/",
+   "date": "2026-12-02",
+   "brief": "Known as “water rats,” these gangs commit robberies, murders, and threaten indigenous leaders. They operate on the Solimões River, as the Amazon River is known in the stretch from the tri-border area that Brazil shares with Colombia and Peru to Manaus, a strategic region for international drug…",
+   "text": "The pirates of the Amazon: chasing drug hauls and sowing terror Known as “water rats,” these gangs commit robberies, murders, and threaten indigenous leaders. They operate on the Solimões River, as the Amazon River is known in the stretch from the tri-border area that Brazil shares with Colombia and Peru to Manaus, a strategic region for international drug trafficking. This content was first published on InfoAmazonia , at The pirates of the Amazon: chasing drug hauls and sowing terror "
+  },
+  {
+   "source": "((o))eco",
+   "kind": "journalism",
+   "title": "Garimpo ocupa área 1,8 vez maior que a mineração industrial no Brasil, aponta MapBiomas",
+   "url": "https://oeco.org.br/noticias/garimpo-ocupa-area-18-vez-maior-que-a-mineracao-industrial-no-brasil-aponta-mapbiomas/",
+   "date": "2026-12-02",
+   "brief": "Expansão da atividade acelerou a partir de 2020 e já forma grandes conglomerados na Amazônia, onde 91,8% da área garimpada do país está concentrada",
+   "text": "Garimpo ocupa área 1,8 vez maior que a mineração industrial no Brasil, aponta MapBiomas Expansão da atividade acelerou a partir de 2020 e já forma grandes conglomerados na Amazônia, onde 91,8% da área garimpada do país está concentrada"
+  },
+  {
+   "source": "Repórter Brasil",
+   "kind": "journalism",
+   "title": "Antes do petróleo, ‘Dubai amazônica’ enfrenta fogo e avanço do garimpo",
+   "url": "https://reporterbrasil.org.br/2026/11/antes-petroleo-dubai-amazonica-fogo-garimpo/",
+   "date": "2026-11-23",
+   "brief": "Cidade do Amapá que serve de base aérea à Petrobras na exploração de óleo na Bacia da Foz do rio Amazonas tem o pior começo de novembro em focos de incêndios desde 2003; ocupações avançam sobre a mata perto da pista do aeroporto",
+   "text": "Antes do petróleo, ‘Dubai amazônica’ enfrenta fogo e avanço do garimpo Cidade do Amapá que serve de base aérea à Petrobras na exploração de óleo na Bacia da Foz do rio Amazonas tem o pior começo de novembro em focos de incêndios desde 2003; ocupações avançam sobre a mata perto da pista do aeroporto The post Antes do petróleo, ‘Dubai amazônica’ enfrenta fogo e avanço do garimpo appeared first on Repórter Brasil . "
+  },
+  {
+   "source": "Repórter Brasil",
+   "kind": "journalism",
+   "title": "Investigação da Repórter Brasil embasa denúncia contra empresas alemãs",
+   "url": "https://reporterbrasil.org.br/2026/11/investigacao-reporter-brasil-embasa-denuncia-empresas-alemas/",
+   "date": "2026-11-18",
+   "brief": "Queixa apresentada a órgão federal da Alemanha aponta que compras de soja de duas empresas do país podem ter ligação com caso de grilagem na Bahia; Repórter Brasil revelou elos de empresas atuantes na área do conflito com redes de exportação de soja",
+   "text": "Investigação da Repórter Brasil embasa denúncia contra empresas alemãs Queixa apresentada a órgão federal da Alemanha aponta que compras de soja de duas empresas do país podem ter ligação com caso de grilagem na Bahia; Repórter Brasil revelou elos de empresas atuantes na área do conflito com redes de exportação de soja The post Investigação da Repórter Brasil embasa denúncia contra empresas alemãs appeared first on Repórter Brasil . "
+  },
+  {
+   "source": "((o))eco",
+   "kind": "journalism",
+   "title": "Da exploração ilegal ao tráfico internacional: a nova face da violência na Amazônia",
+   "url": "https://oeco.org.br/podcast/da-exploracao-ilegal-ao-trafico-internacional-a-nova-face-da-violencia-na-amazonia/",
+   "date": "2026-11-18",
+   "brief": "O episódio investiga a relação entre a expansão dos crimes ambientais, o crime organizado e a transformação dos padrões de violência na Amazônia",
+   "text": "Da exploração ilegal ao tráfico internacional: a nova face da violência na Amazônia O episódio investiga a relação entre a expansão dos crimes ambientais, o crime organizado e a transformação dos padrões de violência na Amazônia"
+  },
+  {
+   "source": "Amazon Watch",
+   "kind": "ngo",
+   "title": "Pope in Peruvian Rainforest Demands Justice for Environmental Defenders Killed for Protecting Amazon",
+   "url": "https://amazonwatch.org/news/2026/1116-pope-in-peruvian-rainforest-demands-justice-for-environmental-defenders-killed-for-protecting-amazon",
+   "date": "2026-11-17",
+   "brief": "“Such abuse leaves deep wounds, often compounded by complicity and impunity.”",
+   "text": "Pope in Peruvian Rainforest Demands Justice for Environmental Defenders Killed for Protecting Amazon “Such abuse leaves deep wounds, often compounded by complicity and impunity.” The post Pope in Peruvian Rainforest Demands Justice for Environmental Defenders Killed for Protecting Amazon first appeared on Amazon Watch ."
+  },
+  {
+   "source": "Amazon Watch",
+   "kind": "ngo",
+   "title": "Indigenous Peoples Halt Oil and Soy Barges on Brazil’s Tapajós River, Demanding Land Demarcation",
+   "url": "https://amazonwatch.org/news/2026/1116-indigenous-peoples-halt-oil-and-soy-barges-on-brazils-tapajos-river-demanding-land-demarcation",
+   "date": "2026-11-16",
+   "brief": "“El Niño dries out the forest and makes fires spread faster. But drought doesn’t set the forest on fire to clear pasture, plant soy, or sell plots of land. We need to investigate who’s doing that and who profits from the burned land.\"",
+   "text": "Indigenous Peoples Halt Oil and Soy Barges on Brazil’s Tapajós River, Demanding Land Demarcation “El Niño dries out the forest and makes fires spread faster. But drought doesn’t set the forest on fire to clear pasture, plant soy, or sell plots of land. We need to investigate who’s doing that and who profits from the burned land.\" The post Indigenous Peoples Halt Oil and Soy Barges on Brazil’s Tapajós River, Demanding Land Demarcation first appeared on Amazon Watch ."
+  },
+  {
+   "source": "Amazon Watch",
+   "kind": "ngo",
+   "title": "10 Actions To Confront Organized Crime and Protect the Amazon",
+   "url": "https://amazonwatch.org/news/2026/1113-10-actions-to-confront-organized-crime-and-protect-the-amazon",
+   "date": "2026-11-14",
+   "brief": "There is no security in the Amazon without Indigenous Peoples, and no true security unless it protects life, collective rights, and the nature we all depend on.",
+   "text": "10 Actions To Confront Organized Crime and Protect the Amazon There is no security in the Amazon without Indigenous Peoples, and no true security unless it protects life, collective rights, and the nature we all depend on. The post 10 Actions To Confront Organized Crime and Protect the Amazon first appeared on Amazon Watch ."
+  },
+  {
+   "source": "Amazônia Real",
+   "kind": "journalism",
+   "title": "O desafio pós-eleitoral do Brasil: o que o Presidente Lula precisa mudar para manter a floresta amazônica de pé",
+   "url": "https://amazoniareal.com.br/o-desafio-pos-eleitoral-do-brasil-o-que-o-presidente-lula-precisa-mudar-para-manter-a-floresta-amazonica-de-pe/",
+   "date": "2026-11-12",
+   "brief": "O estudo de Philip M. Fearnside alerta que a preservação da Amazônia e a prevenção do colapso climático global exigem ações urgentes do governo brasileiro em três frentes principais: combustíveis fósseis, desmatamento e degradação florestal.",
+   "text": "O desafio pós-eleitoral do Brasil: o que o Presidente Lula precisa mudar para manter a floresta amazônica de pé O estudo de Philip M. Fearnside alerta que a preservação da Amazônia e a prevenção do colapso climático global exigem ações urgentes do governo brasileiro em três frentes principais: combustíveis fósseis, desmatamento e degradação florestal. Na área energética, embora incentive debates globais de transição, o país mantém a dependência dos combustíveis fósseis e avança com a abertura de novos campos de exploração, como o projeto na foz do Amazonas. Para conter o desmatamento, o autor destaca a necessidade de fortalecer as medidas de fiscalização e reavaliar projetos de infraestrutura de alto impacto, como a pavimentação da rodovia BR-319, que ameaça abrir o bloco florestal Trans-Purus à exploração. O post O desafio pós-eleitoral do Brasil: o que o Presidente Lula precisa mudar para manter a floresta amazônica de pé apareceu primeiro em Amazônia Real . "
+  },
+  {
+   "source": "Mighty Earth",
+   "kind": "ngo",
+   "title": "Criminal deforestation: Beef giant JBS and its financial backers face coordinated transnational legal actions alleging money laundering",
+   "url": "https://mightyearth.org/article/criminal-deforestation-beef-giant-jbs-and-its-financial-backers-face-coordinated-transnational-legal-actions-alleging-money-laundering/",
+   "date": "2026-11-06",
+   "brief": "",
+   "text": "Criminal deforestation: Beef giant JBS and its financial backers face coordinated transnational legal actions alleging money laundering The post Criminal deforestation: Beef giant JBS and its financial backers face coordinated transnational legal actions alleging money laundering appeared first on Mighty Earth . "
+  },
+  {
+   "source": "Mongabay",
+   "kind": "journalism",
+   "title": "Money laundering complaints target JBS, Barclays over profits linked to illegal deforestation",
+   "url": "https://news.mongabay.com/short-article/2026/11/money-laundering-complaints-target-jbs-barclays-over-profits-linked-to-illegal-deforestation/",
+   "date": "2026-11-05",
+   "brief": "A coalition of legal and environmental groups has filed money laundering complaints against JBS, the world’s largest meat processor, and 12 financial institutions, investors and advisers, including the U.K. bank Barclays.",
+   "text": "Money laundering complaints target JBS, Barclays over profits linked to illegal deforestation A coalition of legal and environmental groups has filed money laundering complaints against JBS, the world’s largest meat processor, and 12 financial institutions, investors and advisers, including the U.K. bank Barclays. The complaints allegedly tie JBS profits to illegal deforestation in the Brazilian Amazon. The Transnational Legal Coalition filed 14 complaints with prosecutors and financial […]"
+  },
+  {
+   "source": "Repórter Brasil",
+   "kind": "journalism",
+   "title": "Posicionamento da JBS para reportagem sobre denúncias de lavagem de dinheiro ligada a desmatamento ilegal",
+   "url": "https://reporterbrasil.org.br/2026/11/posicionamento-da-jbs-para-reportagem-sobre-denuncias-de-lavagem-de-dinheiro-ligada-a-desmatamento-ilegal/",
+   "date": "2026-11-05",
+   "brief": "Leia a reportagem: JBS é denunciada na Europa por lavagem de dinheiro ligada a desmatamento ilegal A JBS lamenta que a campanha da ONG tenha omitido os supostos dados em que se baseiam as alegações contra a Companhia, o que a impede de tomar providências a respeito.",
+   "text": "Posicionamento da JBS para reportagem sobre denúncias de lavagem de dinheiro ligada a desmatamento ilegal Leia a reportagem: JBS é denunciada na Europa por lavagem de dinheiro ligada a desmatamento ilegal A JBS lamenta que a campanha da ONG tenha omitido os supostos dados em que se baseiam as alegações contra a Companhia, o que a impede de tomar providências a respeito. Não podemos nos manifestar sem acesso à metodologia […] The post Posicionamento da JBS para reportagem sobre denúncias de lavagem de dinheiro ligada a desmatamento ilegal appeared first on Repórter Brasil . "
+  },
+  {
+   "source": "Repórter Brasil",
+   "kind": "journalism",
+   "title": "JBS é denunciada na Europa por lavagem de dinheiro ligada a desmatamento ilegal",
+   "url": "https://reporterbrasil.org.br/2026/11/jbs-europa-lavagem-dinheiro-desmatamento/",
+   "date": "2026-11-05",
+   "brief": "Coalizão de organizações que apresentou as denúncias diz que a JBS pode estar associada a mais de 6,5 milhões de hectares desmatados na Amazônia entre 1988 e 2026. Empresa questiona omissão dos dados em que se baseiam as alegações",
+   "text": "JBS é denunciada na Europa por lavagem de dinheiro ligada a desmatamento ilegal Coalizão de organizações que apresentou as denúncias diz que a JBS pode estar associada a mais de 6,5 milhões de hectares desmatados na Amazônia entre 1988 e 2026. Empresa questiona omissão dos dados em que se baseiam as alegações The post JBS é denunciada na Europa por lavagem de dinheiro ligada a desmatamento ilegal appeared first on Repórter Brasil . "
+  },
+  {
+   "source": "Amazônia Real",
+   "kind": "journalism",
+   "title": "Desmatamento e um futuro perigoso em Lábrea – 9: O significado dos resultados",
+   "url": "https://amazoniareal.com.br/desmatamento-e-um-futuro-perigoso-em-labrea-9-o-significado-dos-resultados/",
+   "date": "2026-11-05",
+   "brief": "O desmatamento na porção sul do município de Lábrea, município do Amazonas, vem se intensificando rapidamente ao longo de estradas secundárias, impulsionado pelo enfraquecimento da fiscalização ambiental, pela grilagem de terras e pela extração ilegal de madeira.",
+   "text": "Desmatamento e um futuro perigoso em Lábrea – 9: O significado dos resultados O desmatamento na porção sul do município de Lábrea, município do Amazonas, vem se intensificando rapidamente ao longo de estradas secundárias, impulsionado pelo enfraquecimento da fiscalização ambiental, pela grilagem de terras e pela extração ilegal de madeira. Essa expansão não ocorre de forma uniforme, apresentando estágios avançados de ocupação nas divisas com Rondônia e Acre e ameaçando florestas preservadas ao norte e a oeste, como a região Trans-Purus. O post Desmatamento e um futuro perigoso em Lábrea – 9: O significado dos resultados apareceu primeiro em Amazônia Real . "
+  },
+  {
+   "source": "OCCRP",
+   "kind": "journalism",
+   "title": "DRC Orders Probe into Illegal Mining Following Major Copper and Cobalt Seizure",
+   "url": "https://www.occrp.org/en/news/drc-orders-probe-into-illegal-mining-following-major-copper-and-cobalt-seizure",
+   "date": "2026-11-03",
+   "brief": "The Democratic Republic of the Congo will open an investigation into suspected mining fraud and widespread illegal mining, following the seizure of thousands of tons of copper and cobalt as well as more than 500 trucks and other machines, according to a statement by the Justice Ministry.",
+   "text": "DRC Orders Probe into Illegal Mining Following Major Copper and Cobalt Seizure The Democratic Republic of the Congo will open an investigation into suspected mining fraud and widespread illegal mining, following the seizure of thousands of tons of copper and cobalt as well as more than 500 trucks and other machines, according to a statement by the Justice Ministry. The probe comes two weeks after Congo's mines minister suspended the head of the state agency overseeing artisanal and ​small-scale mining, accusing him of failing to prevent illegal ‌mining on licensed concessions. As the world’s largest producer of cobalt and second-largest producer of copper, the Democratic Republic of the Congo has long struggled with unauthorized miners and cross-border smuggling rings encroaching on industrial concessions held by foreign operators. "
+  },
+  {
+   "source": "Mongabay",
+   "kind": "journalism",
+   "title": "Cyanide ponds from illegal mining threaten Amazon Indigenous territory",
+   "url": "https://news.mongabay.com/2026/11/cyanide-ponds-from-illegal-mining-threaten-amazon-indigenous-territory/",
+   "date": "2026-11-02",
+   "brief": "With mercury increasingly hard to get, illegal gold miners have turned to a cheaper, deadlier alternative.",
+   "text": "Cyanide ponds from illegal mining threaten Amazon Indigenous territory With mercury increasingly hard to get, illegal gold miners have turned to a cheaper, deadlier alternative."
+  },
+  {
+   "source": "Repórter Brasil",
+   "kind": "journalism",
+   "title": "Fundos da XP e Tane Capital investem em fazendas ligadas a denúncia de grilagem na BA",
+   "url": "https://reporterbrasil.org.br/2026/10/fundos-xp-tane-capital-fazendas-denuncia-grilagem-ba/",
+   "date": "2026-10-30",
+   "brief": "Fazendas de soja e algodão adquiridas por dois fundos de investimentos compensam áreas de preservação em imóvel com matrícula bloqueada pela Justiça e ocupado há gerações por comunidade tradicional, segundo a Procuradoria Geral do Estado (PGE) da Bahia",
+   "text": "Fundos da XP e Tane Capital investem em fazendas ligadas a denúncia de grilagem na BA Fazendas de soja e algodão adquiridas por dois fundos de investimentos compensam áreas de preservação em imóvel com matrícula bloqueada pela Justiça e ocupado há gerações por comunidade tradicional, segundo a Procuradoria Geral do Estado (PGE) da Bahia The post Fundos da XP e Tane Capital investem em fazendas ligadas a denúncia de grilagem na BA appeared first on Repórter Brasil . "
+  },
+  {
+   "source": "((o))eco",
+   "kind": "journalism",
+   "title": "Como mapear e rastrear o gado, a madeira e o ouro na Amazônia",
+   "url": "https://oeco.org.br/podcast/a-natureza-da-conversa-6-como-mapear-e-rastrear-o-gado-a-madeira-e-o-ouro-na-amazonia/",
+   "date": "2026-10-28",
+   "brief": "Existem hoje três principais frentes de desmatamento na Amazônia: a pecuária, a exploração ilegal de madeira e o garimpo",
+   "text": "Como mapear e rastrear o gado, a madeira e o ouro na Amazônia Existem hoje três principais frentes de desmatamento na Amazônia: a pecuária, a exploração ilegal de madeira e o garimpo"
+  },
+  {
+   "source": "Amazon Watch",
+   "kind": "ngo",
+   "title": "Brazil’s Vote Is a Victory for the Amazon, Environmentalists Say",
+   "url": "https://amazonwatch.org/news/2026/1026-brazils-vote-is-a-victory-for-the-amazon-environmentalists-say",
+   "date": "2026-10-27",
+   "brief": "“We have to elect people who won’t destroy our rights, who won’t destroy our forests, and who won’t cause the kind of impact that comes from all the talk by other politicians about, rare earths, illegal mining.\"",
+   "text": "Brazil’s Vote Is a Victory for the Amazon, Environmentalists Say “We have to elect people who won’t destroy our rights, who won’t destroy our forests, and who won’t cause the kind of impact that comes from all the talk by other politicians about, rare earths, illegal mining.\" The post Brazil’s Vote Is a Victory for the Amazon, Environmentalists Say first appeared on Amazon Watch ."
+  },
+  {
+   "source": "Amazon Watch",
+   "kind": "ngo",
+   "title": "Lula Wins Brazil Election, but Far-Right Congress Threatens Amazon and Indigenous Rights",
+   "url": "https://amazonwatch.org/news/2026/1026-lula-wins-brazil-election-but-far-right-congress-threatens-amazon-and-indigenous-rights",
+   "date": "2026-10-26",
+   "brief": "“Lula’s victory prevents a president who promised to halt Indigenous land demarcation from taking office, but our territories are far from safe.\"",
+   "text": "Lula Wins Brazil Election, but Far-Right Congress Threatens Amazon and Indigenous Rights “Lula’s victory prevents a president who promised to halt Indigenous land demarcation from taking office, but our territories are far from safe.\" The post Lula Wins Brazil Election, but Far-Right Congress Threatens Amazon and Indigenous Rights first appeared on Amazon Watch ."
+  },
+  {
+   "source": "Repórter Brasil",
+   "kind": "journalism",
+   "title": "Yanomami denunciam ameaças e invasões de garimpeiros às vésperas do 2º turno",
+   "url": "https://reporterbrasil.org.br/2026/10/yanomami-denunciam-ameacas-invasoes-garimpeiros-vespera-2-turno/",
+   "date": "2026-10-23",
+   "brief": "Áreas na TI Yanomami estariam sendo loteadas por garimpeiros, segundo relatório; garimpeiros também teriam ligado para indígenas avisando que “vão voltar” para o território, alerta carta assinada por oito organizações",
+   "text": "Yanomami denunciam ameaças e invasões de garimpeiros às vésperas do 2º turno Áreas na TI Yanomami estariam sendo loteadas por garimpeiros, segundo relatório; garimpeiros também teriam ligado para indígenas avisando que “vão voltar” para o território, alerta carta assinada por oito organizações The post Yanomami denunciam ameaças e invasões de garimpeiros às vésperas do 2º turno appeared first on Repórter Brasil . "
+  },
+  {
+   "source": "Amazon Watch",
+   "kind": "ngo",
+   "title": "Indigenous Peoples Secure Historic U.N. Agreement to Negotiate New Global Protocol Against Environmental Crime",
+   "url": "https://amazonwatch.org/news/2026/1023-indigenous-peoples-secure-historic-un-agreement-to-negotiate-new-global-protocol-against-environmental-crime",
+   "date": "2026-10-23",
+   "brief": "\"Given the threats facing Indigenous Peoples and the Amazon, we owe it to them and to future generations to move forward quickly.”",
+   "text": "Indigenous Peoples Secure Historic U.N. Agreement to Negotiate New Global Protocol Against Environmental Crime \"Given the threats facing Indigenous Peoples and the Amazon, we owe it to them and to future generations to move forward quickly.” The post Indigenous Peoples Secure Historic U.N. Agreement to Negotiate New Global Protocol Against Environmental Crime first appeared on Amazon Watch ."
+  },
+  {
+   "source": "Amazônia Real",
+   "kind": "journalism",
+   "title": "Desmatamento e um futuro perigoso em Lábrea – 8: interpretação dos resultados",
+   "url": "https://amazoniareal.com.br/desmatamento-e-um-futuro-perigoso-em-labrea-8-interpretacao-dos-resultados/",
+   "date": "2026-10-21",
+   "brief": "Este texto encerra a série sobre estudos realizados no município de Lábrea, do Amazonas. As pesquisas analisaram padrões de desmatamento, identificando a dinâmica, a trajetória, a expansão e intensificação, abordando a pressão da ocupações por grilagem e avanço da pecuária.",
+   "text": "Desmatamento e um futuro perigoso em Lábrea – 8: interpretação dos resultados Este texto encerra a série sobre estudos realizados no município de Lábrea, do Amazonas. As pesquisas analisaram padrões de desmatamento, identificando a dinâmica, a trajetória, a expansão e intensificação, abordando a pressão da ocupações por grilagem e avanço da pecuária. O post Desmatamento e um futuro perigoso em Lábrea – 8: interpretação dos resultados apareceu primeiro em Amazônia Real . "
+  },
+  {
+   "source": "Repórter Brasil",
+   "kind": "journalism",
+   "title": "Avanço do garimpo no governo Bolsonaro inundou terra Yanomami de armas, dizem associações",
+   "url": "https://reporterbrasil.org.br/2026/10/garimpo-inunda-terra-yanomami-armas-explosao-mortes/",
+   "date": "2026-10-20",
+   "brief": "Pelo menos 42 indígenas morreram vítimas de armas de fogo entre 2022 e 2023, segundo Ministério da Saúde; mulheres Yanomami dizem que violência é resquício da invasão garimpeira durante o governo de Jair Bolsonaro e temem que eleição de Flávio impulsione atividade ilegal",
+   "text": "Avanço do garimpo no governo Bolsonaro inundou terra Yanomami de armas, dizem associações Pelo menos 42 indígenas morreram vítimas de armas de fogo entre 2022 e 2023, segundo Ministério da Saúde; mulheres Yanomami dizem que violência é resquício da invasão garimpeira durante o governo de Jair Bolsonaro e temem que eleição de Flávio impulsione atividade ilegal The post Avanço do garimpo no governo Bolsonaro inundou terra Yanomami de armas, dizem associações appeared first on Repórter Brasil . "
+  },
+  {
+   "source": "Amazon Watch",
+   "kind": "ngo",
+   "title": "There Is No Security in the Amazon Without Indigenous Peoples",
+   "url": "https://amazonwatch.org/news/2026/1020-there-is-no-security-in-the-amazon-without-indigenous-peoples",
+   "date": "2026-10-20",
+   "brief": "Powerful global markets for gold and cocaine are threatening the heart of the world’s largest tropical forest, and the international community is not doing enough to stop them.",
+   "text": "There Is No Security in the Amazon Without Indigenous Peoples Powerful global markets for gold and cocaine are threatening the heart of the world’s largest tropical forest, and the international community is not doing enough to stop them. The post There Is No Security in the Amazon Without Indigenous Peoples first appeared on Amazon Watch ."
+  },
+  {
+   "source": "Mongabay",
+   "kind": "journalism",
+   "title": "Anatomy of a land grab: the law, likes, and legislator behind an Indigenous land invasion in Brazil",
+   "url": "https://news.mongabay.com/2026/10/anatomy-of-a-land-grab-the-law-likes-and-legislator-behind-an-indigenous-land-invasion-in-brazil/",
+   "date": "2026-10-19",
+   "brief": "The polished leather of Francisco “Torrinho” Torres’ shoes gleamed as he walked toward the lectern in the plenary chamber of the Pará state legislature in the Brazilian Amazon.",
+   "text": "Anatomy of a land grab: the law, likes, and legislator behind an Indigenous land invasion in Brazil The polished leather of Francisco “Torrinho” Torres’ shoes gleamed as he walked toward the lectern in the plenary chamber of the Pará state legislature in the Brazilian Amazon. The 57-year-old rancher-turned-politician moved unhurriedly as he prepared to deliver a speech that would set in motion a series of events leading to new invasions of the […]"
+  },
+  {
+   "source": "((o))eco",
+   "kind": "journalism",
+   "title": "Bolsonaro abriu caminho para o crime organizado dominar territórios da Amazônia",
+   "url": "https://oeco.org.br/analises/bolsonaro-abriu-caminho-para-o-crime-organizado-dominar-territorios-da-amazonia/",
+   "date": "2026-10-19",
+   "brief": "Estudo realizado em parceria com Ministério da Defesa mostra como medidas do governo Bolsonaro favoreceram criminosos na Amazônia; Lula reverteu a crise com resposta do Estado",
+   "text": "Bolsonaro abriu caminho para o crime organizado dominar territórios da Amazônia Estudo realizado em parceria com Ministério da Defesa mostra como medidas do governo Bolsonaro favoreceram criminosos na Amazônia; Lula reverteu a crise com resposta do Estado"
+  },
+  {
+   "source": "Amazon Watch",
+   "kind": "ngo",
+   "title": "Criminal Networks Threaten the Amazon. Indigenous Leaders Want the U.N. To Act.",
+   "url": "https://amazonwatch.org/news/2026/1018-criminal-networks-threaten-the-amazon-indigenous-leaders-want-the-u-n-to-act",
+   "date": "2026-10-18",
+   "brief": "“Our territories, our homes, our waters, the future of our children are at stake.”",
+   "text": "Criminal Networks Threaten the Amazon. Indigenous Leaders Want the U.N. To Act. “Our territories, our homes, our waters, the future of our children are at stake.” The post Criminal Networks Threaten the Amazon. Indigenous Leaders Want the U.N. To Act. first appeared on Amazon Watch ."
+  },
+  {
+   "source": "Repórter Brasil",
+   "kind": "journalism",
+   "title": "Focos de incêndio na Amazônia dobram na semana após o primeiro turno",
+   "url": "https://reporterbrasil.org.br/2026/10/focos-incendio-amazonia-dobram-apos-primeiro-turno/",
+   "date": "2026-10-16",
+   "brief": "Satélites registraram 3.695 focos de calor na semana seguinte à votação, contra 1.854 na semana anterior; pesquisadores ligam alta à seca do El Niño e a indícios de grilagem",
+   "text": "Focos de incêndio na Amazônia dobram na semana após o primeiro turno Satélites registraram 3.695 focos de calor na semana seguinte à votação, contra 1.854 na semana anterior; pesquisadores ligam alta à seca do El Niño e a indícios de grilagem The post Focos de incêndio na Amazônia dobram na semana após o primeiro turno appeared first on Repórter Brasil . "
+  },
+  {
+   "source": "Amazon Watch",
+   "kind": "ngo",
+   "title": "Amazon Indigenous Leaders Head to Vienna To Demand a Voice in Global Fight Against Organized Crime",
+   "url": "https://amazonwatch.org/news/2026/1016-amazon-indigenous-leaders-head-to-vienna-to-demand-a-voice-in-global-fight-against-organized-crime",
+   "date": "2026-10-16",
+   "brief": "\"Safeguarding Indigenous defenders is our strongest defense against environmental crime, and they must not be left to fight it alone.”",
+   "text": "Amazon Indigenous Leaders Head to Vienna To Demand a Voice in Global Fight Against Organized Crime \"Safeguarding Indigenous defenders is our strongest defense against environmental crime, and they must not be left to fight it alone.” The post Amazon Indigenous Leaders Head to Vienna To Demand a Voice in Global Fight Against Organized Crime first appeared on Amazon Watch ."
+  },
+  {
+   "source": "Mongabay",
+   "kind": "journalism",
+   "title": "New tool reveals siege on Indigenous lands in Bolivia’s Amazon",
+   "url": "https://news.mongabay.com/2026/10/new-tool-reveals-siege-on-indigenous-lands-in-bolivias-amazon/",
+   "date": "2026-10-15",
+   "brief": "For most Indigenous peoples in the Bolivian Amazon, the forest is far more than a collection of trees. It is the casa grande, Spanish for “the main house”, where communities, rivers, wildlife, spiritual beings and ancestral memories coexist.",
+   "text": "New tool reveals siege on Indigenous lands in Bolivia’s Amazon For most Indigenous peoples in the Bolivian Amazon, the forest is far more than a collection of trees. It is the casa grande, Spanish for “the main house”, where communities, rivers, wildlife, spiritual beings and ancestral memories coexist. For them, conserving the forest means conserving life itself. Yet data analyzed by Amazonía Traficada (Trafficked Amazon) […]"
+  },
+  {
+   "source": "Sumaúma",
+   "kind": "journalism",
+   "title": "Cattle, soybeans and mining: Bolsonaro’s surrogates in the Amazon",
+   "url": "https://sumauma.com/en/gado-soja-ouro-ilegal-e-mineracao-os-cabos-eleitorais-de-flavio-bolsonaro-na-amazonia/",
+   "date": "2026-10-15",
+   "brief": "Support for the far right candidate follows the frontiers of deforestation, ranching, soybean farming, and illegal mining. Where the Forest is more intact, voters are more likely to favour Lula",
+   "text": "Cattle, soybeans and mining: Bolsonaro’s surrogates in the Amazon Support for the far right candidate follows the frontiers of deforestation, ranching, soybean farming, and illegal mining. Where the Forest is more intact, voters are more likely to favour Lula"
+  },
+  {
+   "source": "Amazônia Real",
+   "kind": "journalism",
+   "title": "Amazônia Real tem um lado: defesa das populações, da liberdade e da democracia",
+   "url": "https://amazoniareal.com.br/amazonia-real-tem-um-lado-defesa-das-populacoes-da-liberdade-e-da-democracia/",
+   "date": "2026-10-15",
+   "brief": "A Amazônia Real divulga seu posicionamento nestas eleições presidenciais. Diante de sério risco de retrocessos e ameaças à liberdade de imprensa, à democracia e às populações amazônicas com uma eventual vitória de um candidato da extrema-direita, a agência manifesta apoio à reeleição de Lula.",
+   "text": "Amazônia Real tem um lado: defesa das populações, da liberdade e da democracia A Amazônia Real divulga seu posicionamento nestas eleições presidenciais. Diante de sério risco de retrocessos e ameaças à liberdade de imprensa, à democracia e às populações amazônicas com uma eventual vitória de um candidato da extrema-direita, a agência manifesta apoio à reeleição de Lula. A Amazônia Real é uma mídia que nasceu há 13 anos e produz jornalismo ouvindo as lideranças amazônicas, influenciando e pautando outros veículos da imprensa. Nosso compromisso ético é com estes grupos sociais. Não aceitamos interferências, imposições de interesses políticos e econômicos e qualquer espécie de censura. O post Amazônia Real tem um lado: defesa das populações, da liberdade e da democracia apareceu primeiro em Amazônia Real . "
+  },
+  {
+   "source": "Amazônia Real",
+   "kind": "journalism",
+   "title": "Juíza intima União e Estados sobre incêndios na Amazônia",
+   "url": "https://amazoniareal.com.br/juiza-intima-uniao-e-estados-sobre-incendios-na-amazonia/",
+   "date": "2026-10-13",
+   "brief": "A decisão fixou prazo de dez dias para que os réus esclareçam seus planos e para apurar eventual omissão ou recusa de ajuda. O processo ocorre em meio à desinformação divulgada pelo comandante dos Bombeiros do Amazonas, que acusou o governo Lula de negar apoio.",
+   "text": "Juíza intima União e Estados sobre incêndios na Amazônia A decisão fixou prazo de dez dias para que os réus esclareçam seus planos e para apurar eventual omissão ou recusa de ajuda. O processo ocorre em meio à desinformação divulgada pelo comandante dos Bombeiros do Amazonas, que acusou o governo Lula de negar apoio. Órgãos federais desmentiram a declaração e revelaram que o próprio governo estadual dispensou o auxílio federal oferecido. Em sobrevoo na região, ministros constataram que os incêndios são criminosos e têm origem direta em áreas preservadas da floresta. O post Juíza intima União e Estados sobre incêndios na Amazônia apareceu primeiro em Amazônia Real . "
+  },
+  {
+   "source": "Amazon Watch",
+   "kind": "ngo",
+   "title": "Honoring the Indigenous Earth Defenders Who Protect the Amazon",
+   "url": "https://amazonwatch.org/news/2026/1012-honoring-the-indigenous-earth-defenders-who-protect-the-amazon",
+   "date": "2026-10-12",
+   "brief": "Paulo Paulino Guajajara defended his people’s territory as a member of the Forest Guardians in the Brazilian Amazon. In 2019, illegal loggers murdered him.",
+   "text": "Honoring the Indigenous Earth Defenders Who Protect the Amazon Paulo Paulino Guajajara defended his people’s territory as a member of the Forest Guardians in the Brazilian Amazon. In 2019, illegal loggers murdered him. The post Honoring the Indigenous Earth Defenders Who Protect the Amazon first appeared on Amazon Watch ."
+  },
+  {
+   "source": "Amazônia Real",
+   "kind": "journalism",
+   "title": "Adaptação climática é por conta própria no Amazonas",
+   "url": "https://amazoniareal.com.br/adaptacao-climatica-e-por-conta-propria-no-amazonas/",
+   "date": "2026-10-02",
+   "brief": "Enquanto o governo estadual elabora o plano de adaptação climática, comunidades indígenas e ribeirinhas criam estratégias independentes, e com os próprios recursos, para enfrentar a seca e calor agravados pelo ‘Super El Niño’.",
+   "text": "Adaptação climática é por conta própria no Amazonas Enquanto o governo estadual elabora o plano de adaptação climática, comunidades indígenas e ribeirinhas criam estratégias independentes, e com os próprios recursos, para enfrentar a seca e calor agravados pelo ‘Super El Niño’. Eles também sentem os impactos dos crimes ambientais dos desmatamentos, das queimadas e da fumaça tóxica, no entorno de Manaus e na região sul do estado - área de influência da BR 319. O governo Lula enviará brigadistas e um helicóptero com helibalde (reservatório flexível) para combater o fogo, mas o governo de Roberto Cidade dispensou os combatentes do Projeto de Resposta em Ações Integradas para Atuação em Situações de Desastres (Respad), segundo o Ministério do Meio Ambiente. O post Adaptação climática é por conta própria no Amazonas apareceu primeiro em Amazônia Real . "
+  },
+  {
+   "source": "Amazônia Real",
+   "kind": "journalism",
+   "title": "Garimpo no rio Madeira é autorizado pela justiça, quase dez anos depois de suspenso",
+   "url": "https://amazoniareal.com.br/garimpo-no-rio-madeira-e-autorizado-pela-justica-quase-dez-anos-depois-de-suspenso/",
+   "date": "2026-09-30",
+   "brief": "As licenças ambientais para exploração de ouro em cidades do sul do Amazonas estavam suspensas desde dezembro de 2017, a pedido do MPF.",
+   "text": "Garimpo no rio Madeira é autorizado pela justiça, quase dez anos depois de suspenso As licenças ambientais para exploração de ouro em cidades do sul do Amazonas estavam suspensas desde dezembro de 2017, a pedido do MPF. Elas foram liberadas pelo então governador Amazonino Mendes (1939-2023), em apoio aos garimpeiros da Coogam que exploravam ouro ilegalmente em cidades do sul do estado. A autorização das licenças, há nove anos, aconteceu após uma série de ataques sofridos por fiscais do Ibama e do ICMBio em Humaitá, em represália à operação de combate ao garimpo ilegal no rio Madeira. O post Garimpo no rio Madeira é autorizado pela justiça, quase dez anos depois de suspenso apareceu primeiro em Amazônia Real . "
+  },
+  {
+   "source": "Mongabay",
+   "kind": "journalism",
+   "title": "Since US intervention, Venezuela’s illegal mining crisis has only worsened, critics say",
+   "url": "https://news.mongabay.com/2026/09/since-us-intervention-venezuelas-illegal-mining-crisis-has-only-worsened-critics-say/",
+   "date": "2026-09-15",
+   "brief": "U.S. Secretary of the Interior Doug Burgum traveled to Venezuela in March with over a dozen mining company executives, holding a meeting in Caracas with local officials to discuss creating a “legitimate mining sector” and removing the criminal groups that currently operate at many mine sites.",
+   "text": "Since US intervention, Venezuela’s illegal mining crisis has only worsened, critics say U.S. Secretary of the Interior Doug Burgum traveled to Venezuela in March with over a dozen mining company executives, holding a meeting in Caracas with local officials to discuss creating a “legitimate mining sector” and removing the criminal groups that currently operate at many mine sites. The economic potential of Venezuela’s mining sector, he said, […]"
+  },
+  {
+   "source": "Amazon Watch",
+   "kind": "ngo",
+   "title": "Rubio’s Regional Tour Doubles Down on Failed Militarized Approach to the Amazon",
+   "url": "https://amazonwatch.org/news/2026/0910-rubios-regional-tour-doubles-down-on-failed-militarized-approach-to-the-amazon",
+   "date": "2026-09-10",
+   "brief": "“The Trump administration’s hyper-militarized approach to addressing ‘narco-terrorism’ in the Andean-Amazon region is likely to fail, while exacerbating violence against communities caught in the crossfire.”",
+   "text": "Rubio’s Regional Tour Doubles Down on Failed Militarized Approach to the Amazon “The Trump administration’s hyper-militarized approach to addressing ‘narco-terrorism’ in the Andean-Amazon region is likely to fail, while exacerbating violence against communities caught in the crossfire.” The post Rubio’s Regional Tour Doubles Down on Failed Militarized Approach to the Amazon first appeared on Amazon Watch ."
+  },
+  {
+   "source": "Amazon Watch",
+   "kind": "ngo",
+   "title": "Amazon Indigenous Community Turns Resistance to Illegal Gold Mining Into a Global Anthem",
+   "url": "https://amazonwatch.org/news/2026/0905-amazon-indigenous-community-turns-resistance-to-illegal-gold-mining-into-a-global-anthem",
+   "date": "2026-09-05",
+   "brief": "\"We are defending the life of the entire planet, that is why we ask ourselves: will we one day make a soup of gold or a soup of dollars?\"",
+   "text": "Amazon Indigenous Community Turns Resistance to Illegal Gold Mining Into a Global Anthem \"We are defending the life of the entire planet, that is why we ask ourselves: will we one day make a soup of gold or a soup of dollars?\" The post Amazon Indigenous Community Turns Resistance to Illegal Gold Mining Into a Global Anthem first appeared on Amazon Watch ."
+  },
+  {
+   "source": "Mongabay",
+   "kind": "journalism",
+   "title": "Invaders storm Indigenous Amazon land, threatening isolated people",
+   "url": "https://news.mongabay.com/2026/09/invaders-storm-indigenous-amazon-land-threatening-isolated-people/",
+   "date": "2026-09-02",
+   "brief": "Nearly 200 people have invaded the Ituna/Itatá Indigenous Land in Brazil’s Pará state since mid‑August, smashing through the Indigenous Affairs Agency (Funai)’s gates, tearing down warning signs and setting up camps inside a territory reserved for uncontacted Indigenous peoples.",
+   "text": "Invaders storm Indigenous Amazon land, threatening isolated people Nearly 200 people have invaded the Ituna/Itatá Indigenous Land in Brazil’s Pará state since mid‑August, smashing through the Indigenous Affairs Agency (Funai)’s gates, tearing down warning signs and setting up camps inside a territory reserved for uncontacted Indigenous peoples. The surge followed the creation of the Bacajaí Environmental Protection Area (APA Bacajaí) under a new […]"
+  },
+  {
+   "source": "Amazônia Real",
+   "kind": "journalism",
+   "title": "Desmatamento e um futuro perigoso em Lábrea – 1: introdução à série",
+   "url": "https://amazoniareal.com.br/desmatamento-e-um-futuro-perigoso-em-labrea-1-introducao-a-serie/",
+   "date": "2026-09-02",
+   "brief": "Em nova série, autores alertam sobre os impactos ambientais na região de Lábrea, município localizado em área de forte pressão de desmatamento e crimes ambientais, e cujas ocupações podem se estender à região Trans-Purus.",
+   "text": "Desmatamento e um futuro perigoso em Lábrea – 1: introdução à série Em nova série, autores alertam sobre os impactos ambientais na região de Lábrea, município localizado em área de forte pressão de desmatamento e crimes ambientais, e cujas ocupações podem se estender à região Trans-Purus. A perda de floresta nessa região seria catastrófica para o Brasil, pois ela é crucial para a reciclagem da água que é transportada para São Paulo e outras partes do sudeste e sul do Brasil pelos “rios voadores”. O post Desmatamento e um futuro perigoso em Lábrea – 1: introdução à série apareceu primeiro em Amazônia Real . "
+  },
+  {
+   "source": "Mongabay",
+   "kind": "journalism",
+   "title": "Illegal mining threatens Ghana’s first marine protected area",
+   "url": "https://news.mongabay.com/2026/08/illegal-mining-threatens-ghanas-first-marine-protected-area/",
+   "date": "2026-08-12",
+   "brief": "Ghana’s land ministry is failing to act against illegal gold mining in the Greater Cape Three Points Forest Reserve, say conservationists.",
+   "text": "Illegal mining threatens Ghana’s first marine protected area Ghana’s land ministry is failing to act against illegal gold mining in the Greater Cape Three Points Forest Reserve, say conservationists. Their call comes as pollution threatens vulnerable and endangered species in both the protected forest and the adjacent waters of a newly declared marine protected area. Mining activity is causing toxic chemicals, including mercury, […]"
+  },
+  {
+   "source": "Amazônia Real",
+   "kind": "journalism",
+   "title": "Por que os desmatadores investem em destruir a floresta amazônica – 5: dinâmica do mercado de terras em Apuí",
+   "url": "https://amazoniareal.com.br/por-que-os-desmatadores-investem-em-destruir-a-floresta-amazonica-5-dinamica-do-mercado-de-terras-em-apui/",
+   "date": "2026-08-10",
+   "brief": "As transações de terras estão ocorrendo em ritmo acelerado em Apuí (e com preços crescentes), mesmo em posses fundiárias com embargos emitidos por órgãos ambientais federais ou estaduais, ou naquelas sem registro ou título de propriedade oficial.",
+   "text": "Por que os desmatadores investem em destruir a floresta amazônica – 5: dinâmica do mercado de terras em Apuí As transações de terras estão ocorrendo em ritmo acelerado em Apuí (e com preços crescentes), mesmo em posses fundiárias com embargos emitidos por órgãos ambientais federais ou estaduais, ou naquelas sem registro ou título de propriedade oficial. O post Por que os desmatadores investem em destruir a floresta amazônica – 5: dinâmica do mercado de terras em Apuí apareceu primeiro em Amazônia Real . "
+  },
+  {
+   "source": "Sumaúma",
+   "kind": "journalism",
+   "title": "Victims of gold: the Yanomami demand a new strategy against illegal mining",
+   "url": "https://sumauma.com/en/o-ouro-que-mata-sob-assedio-de-garimpeiros-yanomami-cobram-plano-para-2027/",
+   "date": "2026-08-06",
+   "brief": "In this second report in a series, SUMAÚMA explores a worrying new trend in Brazil's largest indigenous territory: small-scale mining persists despite a successful government crackdown on larger operations.",
+   "text": "Victims of gold: the Yanomami demand a new strategy against illegal mining In this second report in a series, SUMAÚMA explores a worrying new trend in Brazil's largest indigenous territory: small-scale mining persists despite a successful government crackdown on larger operations. Unless a more effective and permanent plan is put in place by December, residents fear a fresh influx."
+  },
+  {
+   "source": "Amazon Watch",
+   "kind": "ngo",
+   "title": "The False Security of the Amazonian Triple Border and the Challenge for the New Governments",
+   "url": "https://amazonwatch.org/news/2026/0806-the-false-security-of-the-amazonian-triple-border-and-the-challenge-for-the-new-governments",
+   "date": "2026-08-06",
+   "brief": "We are facing a scenario where extractive activities and illicit economies converge with highly adaptive armed actors and with states that are weak, absent, corrupt, or violent against their own populations. The recipe is dangerous.",
+   "text": "The False Security of the Amazonian Triple Border and the Challenge for the New Governments We are facing a scenario where extractive activities and illicit economies converge with highly adaptive armed actors and with states that are weak, absent, corrupt, or violent against their own populations. The recipe is dangerous. The post The False Security of the Amazonian Triple Border and the Challenge for the New Governments first appeared on Amazon Watch ."
+  }
+ ]
+}
