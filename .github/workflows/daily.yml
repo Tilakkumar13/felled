@@ -1,0 +1,28 @@
+name: Daily update
+
+on:
+  schedule:
+    - cron: "17 5 * * *"   # every day, 05:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  leads:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Collect investigations from journalists and NGOs
+        run: python pipeline/leads.py leads.json
+      - name: Precompute hotspots and the biggest fresh clearings
+        run: python pipeline/hotspots.py hotspots.json
+      - name: Commit if anything changed
+        run: |
+          git config user.name "felled-bot"
+          git config user.email "felled-bot@users.noreply.github.com"
+          git add leads.json hotspots.json
+          git diff --cached --quiet || (git commit -m "Daily update: alerts and investigations" && git push)
