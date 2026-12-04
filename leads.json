@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-03T22:43:20Z",
+ "updated": "2026-12-04T11:39:48Z",
  "days": 120,
- "count": 48,
+ "count": 49,
  "sources": [
   {
    "name": "Mongabay",
@@ -152,6 +152,24 @@
   }
  ],
  "leads": [
+  {
+   "source": "Repórter Brasil",
+   "kind": "journalism",
+   "title": "Fogo sufoca a Amazônia no pior novembro em 22 anos; MPF aponta grilagem",
+   "url": "https://reporterbrasil.org.br/2026/12/fogo-amazonia-pior-novembro-grilagem/",
+   "date": "2026-12-04",
+   "brief": "Em Santarém, 58 pessoas foram atendidas por intoxicação em um dia e a universidade suspendeu aulas; MPF cobra União, Pará e 28 municípios por omissão na crise",
+   "text": "Fogo sufoca a Amazônia no pior novembro em 22 anos; MPF aponta grilagem Em Santarém, 58 pessoas foram atendidas por intoxicação em um dia e a universidade suspendeu aulas; MPF cobra União, Pará e 28 municípios por omissão na crise The post Fogo sufoca a Amazônia no pior novembro em 22 anos; MPF aponta grilagem appeared first on Repórter Brasil . "
+  },
+  {
+   "source": "((o))eco",
+   "kind": "journalism",
+   "title": "“Incêndios no Pará estão ligados à grilagem e ao desmatamento ilegal, aponta MPF” e mais",
+   "url": "https://oeco.org.br/mailing/incendios-no-para-estao-ligados-a-grilagem-e-ao-desmatamento-ilegal-aponta-mpf-e-mais/",
+   "date": "2026-12-04",
+   "brief": "Órgão entra com ação civil pública responsabiliza União, governo estadual e 28 municípios pela falta de resposta articulada às queimadas e pede indenização de R$ 200 milhões",
+   "text": "“Incêndios no Pará estão ligados à grilagem e ao desmatamento ilegal, aponta MPF” e mais Órgão entra com ação civil pública responsabiliza União, governo estadual e 28 municípios pela falta de resposta articulada às queimadas e pede indenização de R$ 200 milhões"
+  },
   {
    "source": "((o))eco",
    "kind": "journalism",
@@ -565,15 +583,6 @@
    "date": "2026-08-10",
    "brief": "As transações de terras estão ocorrendo em ritmo acelerado em Apuí (e com preços crescentes), mesmo em posses fundiárias com embargos emitidos por órgãos ambientais federais ou estaduais, ou naquelas sem registro ou título de propriedade oficial.",
    "text": "Por que os desmatadores investem em destruir a floresta amazônica – 5: dinâmica do mercado de terras em Apuí As transações de terras estão ocorrendo em ritmo acelerado em Apuí (e com preços crescentes), mesmo em posses fundiárias com embargos emitidos por órgãos ambientais federais ou estaduais, ou naquelas sem registro ou título de propriedade oficial. O post Por que os desmatadores investem em destruir a floresta amazônica – 5: dinâmica do mercado de terras em Apuí apareceu primeiro em Amazônia Real . "
-  },
-  {
-   "source": "Sumaúma",
-   "kind": "journalism",
-   "title": "Victims of gold: the Yanomami demand a new strategy against illegal mining",
-   "url": "https://sumauma.com/en/o-ouro-que-mata-sob-assedio-de-garimpeiros-yanomami-cobram-plano-para-2027/",
-   "date": "2026-08-06",
-   "brief": "In this second report in a series, SUMAÚMA explores a worrying new trend in Brazil's largest indigenous territory: small-scale mining persists despite a successful government crackdown on larger operations.",
-   "text": "Victims of gold: the Yanomami demand a new strategy against illegal mining In this second report in a series, SUMAÚMA explores a worrying new trend in Brazil's largest indigenous territory: small-scale mining persists despite a successful government crackdown on larger operations. Unless a more effective and permanent plan is put in place by December, residents fear a fresh influx."
   },
   {
    "source": "Amazon Watch",
