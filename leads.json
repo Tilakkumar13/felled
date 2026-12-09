@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-08T16:46:02Z",
+ "updated": "2026-12-09T18:59:46Z",
  "days": 120,
- "count": 47,
+ "count": 41,
  "sources": [
   {
    "name": "Mongabay",
@@ -153,6 +153,24 @@
  ],
  "leads": [
   {
+   "source": "Mongabay",
+   "kind": "journalism",
+   "title": "New global analysis maps lands used by uncontacted peoples with the most forest loss",
+   "url": "https://news.mongabay.com/custom-story/2026/12/new-global-analysis-maps-lands-used-by-uncontacted-peoples-with-the-most-forest-loss/",
+   "date": "2026-12-09",
+   "brief": "In 2025, Mongabay embarked on a project to uncover forest loss across lands used by uncontacted peoples around the world. With the help of national Indigenous organizations and experts, we compiled public information on areas where the presence of uncontacted peoples — better known as peoples…",
+   "text": "New global analysis maps lands used by uncontacted peoples with the most forest loss In 2025, Mongabay embarked on a project to uncover forest loss across lands used by uncontacted peoples around the world. With the help of national Indigenous organizations and experts, we compiled public information on areas where the presence of uncontacted peoples — better known as peoples living in voluntary isolation — has been confirmed, and […]"
+  },
+  {
+   "source": "((o))eco",
+   "kind": "journalism",
+   "title": "Alvo de investigação sobre grilagem em reserva, secretário de RO deixa o cargo",
+   "url": "https://oeco.org.br/salada-verde/alvo-de-investigacao-sobre-grilagem-em-reserva-secretario-de-ro-deixa-o-cargo/",
+   "date": "2026-12-08",
+   "brief": "Gilmar Oliveira de Souza ocupava o cargo de secretário-adjunto da Secretaria de Estado do Desenvolvimento Ambiental (Sedam) e da Casa Civil do Governo de Rondônia",
+   "text": "Alvo de investigação sobre grilagem em reserva, secretário de RO deixa o cargo Gilmar Oliveira de Souza ocupava o cargo de secretário-adjunto da Secretaria de Estado do Desenvolvimento Ambiental (Sedam) e da Casa Civil do Governo de Rondônia"
+  },
+  {
    "source": "Repórter Brasil",
    "kind": "journalism",
    "title": "Fogo sufoca a Amazônia no pior novembro em 22 anos; MPF aponta grilagem",
@@ -160,15 +178,6 @@
    "date": "2026-12-04",
    "brief": "Em Santarém, 58 pessoas foram atendidas por intoxicação em um dia e a universidade suspendeu aulas; MPF cobra União, Pará e 28 municípios por omissão na crise",
    "text": "Fogo sufoca a Amazônia no pior novembro em 22 anos; MPF aponta grilagem Em Santarém, 58 pessoas foram atendidas por intoxicação em um dia e a universidade suspendeu aulas; MPF cobra União, Pará e 28 municípios por omissão na crise The post Fogo sufoca a Amazônia no pior novembro em 22 anos; MPF aponta grilagem appeared first on Repórter Brasil . "
-  },
-  {
-   "source": "((o))eco",
-   "kind": "journalism",
-   "title": "Com 35% da flora sob ameaça de extinção, Cerrado precisa de novas estratégias de conservação",
-   "url": "https://oeco.org.br/reportagens/com-35-da-flora-sob-ameaca-de-extincao-cerrado-precisa-de-novas-estrategias-de-conservacao/",
-   "date": "2026-12-04",
-   "brief": "Bioma enfrenta pressão crescente do desmatamento, das queimadas e da expansão agrícola, enquanto a falta de conhecimento científico sobre a flora campestre e savânica dificulta a conservação",
-   "text": "Com 35% da flora sob ameaça de extinção, Cerrado precisa de novas estratégias de conservação Bioma enfrenta pressão crescente do desmatamento, das queimadas e da expansão agrícola, enquanto a falta de conhecimento científico sobre a flora campestre e savânica dificulta a conservação"
   },
   {
    "source": "((o))eco",
@@ -297,15 +306,6 @@
    "text": "Criminal deforestation: Beef giant JBS and its financial backers face coordinated transnational legal actions alleging money laundering The post Criminal deforestation: Beef giant JBS and its financial backers face coordinated transnational legal actions alleging money laundering appeared first on Mighty Earth . "
   },
   {
-   "source": "Mongabay",
-   "kind": "journalism",
-   "title": "Money laundering complaints target JBS, Barclays over profits linked to illegal deforestation",
-   "url": "https://news.mongabay.com/short-article/2026/11/money-laundering-complaints-target-jbs-barclays-over-profits-linked-to-illegal-deforestation/",
-   "date": "2026-11-05",
-   "brief": "A coalition of legal and environmental groups has filed money laundering complaints against JBS, the world’s largest meat processor, and 12 financial institutions, investors and advisers, including the U.K. bank Barclays.",
-   "text": "Money laundering complaints target JBS, Barclays over profits linked to illegal deforestation A coalition of legal and environmental groups has filed money laundering complaints against JBS, the world’s largest meat processor, and 12 financial institutions, investors and advisers, including the U.K. bank Barclays. The complaints allegedly tie JBS profits to illegal deforestation in the Brazilian Amazon. The Transnational Legal Coalition filed 14 complaints with prosecutors and financial […]"
-  },
-  {
    "source": "Repórter Brasil",
    "kind": "journalism",
    "title": "Posicionamento da JBS para reportagem sobre denúncias de lavagem de dinheiro ligada a desmatamento ilegal",
@@ -331,15 +331,6 @@
    "date": "2026-11-05",
    "brief": "O desmatamento na porção sul do município de Lábrea, município do Amazonas, vem se intensificando rapidamente ao longo de estradas secundárias, impulsionado pelo enfraquecimento da fiscalização ambiental, pela grilagem de terras e pela extração ilegal de madeira.",
    "text": "Desmatamento e um futuro perigoso em Lábrea – 9: O significado dos resultados O desmatamento na porção sul do município de Lábrea, município do Amazonas, vem se intensificando rapidamente ao longo de estradas secundárias, impulsionado pelo enfraquecimento da fiscalização ambiental, pela grilagem de terras e pela extração ilegal de madeira. Essa expansão não ocorre de forma uniforme, apresentando estágios avançados de ocupação nas divisas com Rondônia e Acre e ameaçando florestas preservadas ao norte e a oeste, como a região Trans-Purus. O post Desmatamento e um futuro perigoso em Lábrea – 9: O significado dos resultados apareceu primeiro em Amazônia Real . "
-  },
-  {
-   "source": "Mongabay",
-   "kind": "journalism",
-   "title": "Cyanide ponds from illegal mining threaten Amazon Indigenous territory",
-   "url": "https://news.mongabay.com/2026/11/cyanide-ponds-from-illegal-mining-threaten-amazon-indigenous-territory/",
-   "date": "2026-11-02",
-   "brief": "With mercury increasingly hard to get, illegal gold miners have turned to a cheaper, deadlier alternative.",
-   "text": "Cyanide ponds from illegal mining threaten Amazon Indigenous territory With mercury increasingly hard to get, illegal gold miners have turned to a cheaper, deadlier alternative."
   },
   {
    "source": "Repórter Brasil",
@@ -414,15 +405,6 @@
    "text": "There Is No Security in the Amazon Without Indigenous Peoples Powerful global markets for gold and cocaine are threatening the heart of the world’s largest tropical forest, and the international community is not doing enough to stop them. The post There Is No Security in the Amazon Without Indigenous Peoples first appeared on Amazon Watch ."
   },
   {
-   "source": "Mongabay",
-   "kind": "journalism",
-   "title": "Anatomy of a land grab: the law, likes, and legislator behind an Indigenous land invasion in Brazil",
-   "url": "https://news.mongabay.com/2026/10/anatomy-of-a-land-grab-the-law-likes-and-legislator-behind-an-indigenous-land-invasion-in-brazil/",
-   "date": "2026-10-19",
-   "brief": "The polished leather of Francisco “Torrinho” Torres’ shoes gleamed as he walked toward the lectern in the plenary chamber of the Pará state legislature in the Brazilian Amazon.",
-   "text": "Anatomy of a land grab: the law, likes, and legislator behind an Indigenous land invasion in Brazil The polished leather of Francisco “Torrinho” Torres’ shoes gleamed as he walked toward the lectern in the plenary chamber of the Pará state legislature in the Brazilian Amazon. The 57-year-old rancher-turned-politician moved unhurriedly as he prepared to deliver a speech that would set in motion a series of events leading to new invasions of the […]"
-  },
-  {
    "source": "((o))eco",
    "kind": "journalism",
    "title": "Bolsonaro abriu caminho para o crime organizado dominar territórios da Amazônia",
@@ -457,15 +439,6 @@
    "date": "2026-10-16",
    "brief": "\"Safeguarding Indigenous defenders is our strongest defense against environmental crime, and they must not be left to fight it alone.”",
    "text": "Amazon Indigenous Leaders Head to Vienna To Demand a Voice in Global Fight Against Organized Crime \"Safeguarding Indigenous defenders is our strongest defense against environmental crime, and they must not be left to fight it alone.” The post Amazon Indigenous Leaders Head to Vienna To Demand a Voice in Global Fight Against Organized Crime first appeared on Amazon Watch ."
-  },
-  {
-   "source": "Mongabay",
-   "kind": "journalism",
-   "title": "New tool reveals siege on Indigenous lands in Bolivia’s Amazon",
-   "url": "https://news.mongabay.com/2026/10/new-tool-reveals-siege-on-indigenous-lands-in-bolivias-amazon/",
-   "date": "2026-10-15",
-   "brief": "For most Indigenous peoples in the Bolivian Amazon, the forest is far more than a collection of trees. It is the casa grande, Spanish for “the main house”, where communities, rivers, wildlife, spiritual beings and ancestral memories coexist.",
-   "text": "New tool reveals siege on Indigenous lands in Bolivia’s Amazon For most Indigenous peoples in the Bolivian Amazon, the forest is far more than a collection of trees. It is the casa grande, Spanish for “the main house”, where communities, rivers, wildlife, spiritual beings and ancestral memories coexist. For them, conserving the forest means conserving life itself. Yet data analyzed by Amazonía Traficada (Trafficked Amazon) […]"
   },
   {
    "source": "Sumaúma",
@@ -522,15 +495,6 @@
    "text": "Garimpo no rio Madeira é autorizado pela justiça, quase dez anos depois de suspenso As licenças ambientais para exploração de ouro em cidades do sul do Amazonas estavam suspensas desde dezembro de 2017, a pedido do MPF. Elas foram liberadas pelo então governador Amazonino Mendes (1939-2023), em apoio aos garimpeiros da Coogam que exploravam ouro ilegalmente em cidades do sul do estado. A autorização das licenças, há nove anos, aconteceu após uma série de ataques sofridos por fiscais do Ibama e do ICMBio em Humaitá, em represália à operação de combate ao garimpo ilegal no rio Madeira. O post Garimpo no rio Madeira é autorizado pela justiça, quase dez anos depois de suspenso apareceu primeiro em Amazônia Real . "
   },
   {
-   "source": "Mongabay",
-   "kind": "journalism",
-   "title": "Since US intervention, Venezuela’s illegal mining crisis has only worsened, critics say",
-   "url": "https://news.mongabay.com/2026/09/since-us-intervention-venezuelas-illegal-mining-crisis-has-only-worsened-critics-say/",
-   "date": "2026-09-15",
-   "brief": "U.S. Secretary of the Interior Doug Burgum traveled to Venezuela in March with over a dozen mining company executives, holding a meeting in Caracas with local officials to discuss creating a “legitimate mining sector” and removing the criminal groups that currently operate at many mine sites.",
-   "text": "Since US intervention, Venezuela’s illegal mining crisis has only worsened, critics say U.S. Secretary of the Interior Doug Burgum traveled to Venezuela in March with over a dozen mining company executives, holding a meeting in Caracas with local officials to discuss creating a “legitimate mining sector” and removing the criminal groups that currently operate at many mine sites. The economic potential of Venezuela’s mining sector, he said, […]"
-  },
-  {
    "source": "Amazon Watch",
    "kind": "ngo",
    "title": "Rubio’s Regional Tour Doubles Down on Failed Militarized Approach to the Amazon",
@@ -549,15 +513,6 @@
    "text": "Amazon Indigenous Community Turns Resistance to Illegal Gold Mining Into a Global Anthem \"We are defending the life of the entire planet, that is why we ask ourselves: will we one day make a soup of gold or a soup of dollars?\" The post Amazon Indigenous Community Turns Resistance to Illegal Gold Mining Into a Global Anthem first appeared on Amazon Watch ."
   },
   {
-   "source": "Mongabay",
-   "kind": "journalism",
-   "title": "Invaders storm Indigenous Amazon land, threatening isolated people",
-   "url": "https://news.mongabay.com/2026/09/invaders-storm-indigenous-amazon-land-threatening-isolated-people/",
-   "date": "2026-09-02",
-   "brief": "Nearly 200 people have invaded the Ituna/Itatá Indigenous Land in Brazil’s Pará state since mid‑August, smashing through the Indigenous Affairs Agency (Funai)’s gates, tearing down warning signs and setting up camps inside a territory reserved for uncontacted Indigenous peoples.",
-   "text": "Invaders storm Indigenous Amazon land, threatening isolated people Nearly 200 people have invaded the Ituna/Itatá Indigenous Land in Brazil’s Pará state since mid‑August, smashing through the Indigenous Affairs Agency (Funai)’s gates, tearing down warning signs and setting up camps inside a territory reserved for uncontacted Indigenous peoples. The surge followed the creation of the Bacajaí Environmental Protection Area (APA Bacajaí) under a new […]"
-  },
-  {
    "source": "Amazônia Real",
    "kind": "journalism",
    "title": "Desmatamento e um futuro perigoso em Lábrea – 1: introdução à série",
@@ -565,15 +520,6 @@
    "date": "2026-09-02",
    "brief": "Em nova série, autores alertam sobre os impactos ambientais na região de Lábrea, município localizado em área de forte pressão de desmatamento e crimes ambientais, e cujas ocupações podem se estender à região Trans-Purus.",
    "text": "Desmatamento e um futuro perigoso em Lábrea – 1: introdução à série Em nova série, autores alertam sobre os impactos ambientais na região de Lábrea, município localizado em área de forte pressão de desmatamento e crimes ambientais, e cujas ocupações podem se estender à região Trans-Purus. A perda de floresta nessa região seria catastrófica para o Brasil, pois ela é crucial para a reciclagem da água que é transportada para São Paulo e outras partes do sudeste e sul do Brasil pelos “rios voadores”. O post Desmatamento e um futuro perigoso em Lábrea – 1: introdução à série apareceu primeiro em Amazônia Real . "
-  },
-  {
-   "source": "Mongabay",
-   "kind": "journalism",
-   "title": "Illegal mining threatens Ghana’s first marine protected area",
-   "url": "https://news.mongabay.com/2026/08/illegal-mining-threatens-ghanas-first-marine-protected-area/",
-   "date": "2026-08-12",
-   "brief": "Ghana’s land ministry is failing to act against illegal gold mining in the Greater Cape Three Points Forest Reserve, say conservationists.",
-   "text": "Illegal mining threatens Ghana’s first marine protected area Ghana’s land ministry is failing to act against illegal gold mining in the Greater Cape Three Points Forest Reserve, say conservationists. Their call comes as pollution threatens vulnerable and endangered species in both the protected forest and the adjacent waters of a newly declared marine protected area. Mining activity is causing toxic chemicals, including mercury, […]"
   }
  ]
 }
