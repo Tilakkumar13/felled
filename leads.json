@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T18:59:46Z",
+ "updated": "2026-12-10T20:55:40Z",
  "days": 120,
- "count": 41,
+ "count": 52,
  "sources": [
   {
    "name": "Mongabay",
@@ -153,13 +153,31 @@
  ],
  "leads": [
   {
-   "source": "Mongabay",
+   "source": "Sumaúma",
    "kind": "journalism",
-   "title": "New global analysis maps lands used by uncontacted peoples with the most forest loss",
-   "url": "https://news.mongabay.com/custom-story/2026/12/new-global-analysis-maps-lands-used-by-uncontacted-peoples-with-the-most-forest-loss/",
+   "title": "Agro é fogo: o gado, a soja e os bilhões de reais associados às terras que queimam na Amazônia",
+   "url": "https://sumauma.com/en/agro-e-fogo-o-gado-a-soja-e-os-bilhoes-de-reais-associados-as-terras-que-queimam-na-amazonia/",
+   "date": "2026-12-10",
+   "brief": "Levantamento de SUMAÚMA revela que quase metade dos focos de calor no Pará ocorreu em imóveis cadastrados como propriedades ou posses particulares; mais de 7 mil desses imóveis têm declarantes ligados à movimentação de gado",
+   "text": "Agro é fogo: o gado, a soja e os bilhões de reais associados às terras que queimam na Amazônia Levantamento de SUMAÚMA revela que quase metade dos focos de calor no Pará ocorreu em imóveis cadastrados como propriedades ou posses particulares; mais de 7 mil desses imóveis têm declarantes ligados à movimentação de gado"
+  },
+  {
+   "source": "Amazon Watch",
+   "kind": "ngo",
+   "title": "Crude Bet",
+   "url": "https://amazonwatch.org/news/2026/1210-crude-bet",
+   "date": "2026-12-10",
+   "brief": "Ecuador’s proposed oil expansion presents unacceptable risks to prospective investors, raises serious questions about the commercial viability of new oil projects, and threatens Indigenous rights, the Amazon rainforest, and the country’s long-term economic stability.",
+   "text": "Crude Bet Ecuador’s proposed oil expansion presents unacceptable risks to prospective investors, raises serious questions about the commercial viability of new oil projects, and threatens Indigenous rights, the Amazon rainforest, and the country’s long-term economic stability. The post Crude Bet first appeared on Amazon Watch ."
+  },
+  {
+   "source": "Human Rights Watch",
+   "kind": "ngo",
+   "title": "Brazilian Senators Should Approve the Escazú Agreement",
+   "url": "https://www.hrw.org/news/2026/12/09/brazilian-senators-should-approve-the-escazu-agreement",
    "date": "2026-12-09",
-   "brief": "In 2025, Mongabay embarked on a project to uncover forest loss across lands used by uncontacted peoples around the world. With the help of national Indigenous organizations and experts, we compiled public information on areas where the presence of uncontacted peoples — better known as peoples…",
-   "text": "New global analysis maps lands used by uncontacted peoples with the most forest loss In 2025, Mongabay embarked on a project to uncover forest loss across lands used by uncontacted peoples around the world. With the help of national Indigenous organizations and experts, we compiled public information on areas where the presence of uncontacted peoples — better known as peoples living in voluntary isolation — has been confirmed, and […]"
+   "brief": "Play Video The dramatic situation in the Amazon, where thousands of fires are raging, should be a wake-up call to Brazil’s Senate to pass legislation to enhance environmental protection. Approving the Escazú Agreement is a key step.",
+   "text": "Brazilian Senators Should Approve the Escazú Agreement Play Video The dramatic situation in the Amazon, where thousands of fires are raging, should be a wake-up call to Brazil’s Senate to pass legislation to enhance environmental protection. Approving the Escazú Agreement is a key step. It would improve access to environmental information, which could include fire and air-quality data, as well as greater scrutiny over authorities’ response to the crisis. Forest fires—thousands of them set deliberately—increased more than 80 percent from January through November 2026, compared to the same period the year before. Authorities have shut down schools to protect students from the air pollution that is driving many to hospitals. Indigenous and other forest-dependent communities are on the frontline trying to stop the fires that are destroying their livelihoods. The Escazú Agreement—a landmark treaty for Latin America and the Caribbean that fosters access to information and public participation in decision-making on environmental matters—would empower those communities by promoting access to justice and protection measures. Environmental defenders have long put their lives on the line as they stand up against the people profiting from illegal land-grabbing, logging, and mining. Their activism, however, comes at a cost: those groups face high levels of violence. Brazil has a program to protect human rights defenders, with 887 people enrolled at the federal level, but its legal basis is a decree. The Escazú Agreement would buttress their legal protection and obligate any president to prevent violence against environmental defenders and ensure accountability if it happens. As home to about 60 percent of the Amazon’s rainforest, Brazil should join neighboring countries like Colombia, Ecuador, Bolivia and Guyana, which have already ratified the agreement. The ball has been in the Brazilian Senate’s court since the Lower House approved the treaty a year ago. At least 150 civil so"
   },
   {
    "source": "((o))eco",
@@ -288,6 +306,15 @@
    "text": "10 Actions To Confront Organized Crime and Protect the Amazon There is no security in the Amazon without Indigenous Peoples, and no true security unless it protects life, collective rights, and the nature we all depend on. The post 10 Actions To Confront Organized Crime and Protect the Amazon first appeared on Amazon Watch ."
   },
   {
+   "source": "Mongabay",
+   "kind": "journalism",
+   "title": "Honduras declares ‘environmental emergency’ in Río Plátano Biosphere Reserve",
+   "url": "https://news.mongabay.com/short-article/2026/11/honduras-declares-environmental-emergency-in-rio-platano-biosphere-reserve/",
+   "date": "2026-11-13",
+   "brief": "Deforestation, organized crime and the expansion of cattle ranching have led the government in Honduras to announce an “environmental emergency” in the Río Plátano Biosphere Reserve, the largest protected area in the country. The 36-month emergency, issued as a presidential decree on Nov.",
+   "text": "Honduras declares ‘environmental emergency’ in Río Plátano Biosphere Reserve Deforestation, organized crime and the expansion of cattle ranching have led the government in Honduras to announce an “environmental emergency” in the Río Plátano Biosphere Reserve, the largest protected area in the country. The 36-month emergency, issued as a presidential decree on Nov. 10, will devote 1.5 billion Honduran lempiras (more than $55 million) over […]"
+  },
+  {
    "source": "Amazônia Real",
    "kind": "journalism",
    "title": "O desafio pós-eleitoral do Brasil: o que o Presidente Lula precisa mudar para manter a floresta amazônica de pé",
@@ -295,6 +322,24 @@
    "date": "2026-11-12",
    "brief": "O estudo de Philip M. Fearnside alerta que a preservação da Amazônia e a prevenção do colapso climático global exigem ações urgentes do governo brasileiro em três frentes principais: combustíveis fósseis, desmatamento e degradação florestal.",
    "text": "O desafio pós-eleitoral do Brasil: o que o Presidente Lula precisa mudar para manter a floresta amazônica de pé O estudo de Philip M. Fearnside alerta que a preservação da Amazônia e a prevenção do colapso climático global exigem ações urgentes do governo brasileiro em três frentes principais: combustíveis fósseis, desmatamento e degradação florestal. Na área energética, embora incentive debates globais de transição, o país mantém a dependência dos combustíveis fósseis e avança com a abertura de novos campos de exploração, como o projeto na foz do Amazonas. Para conter o desmatamento, o autor destaca a necessidade de fortalecer as medidas de fiscalização e reavaliar projetos de infraestrutura de alto impacto, como a pavimentação da rodovia BR-319, que ameaça abrir o bloco florestal Trans-Purus à exploração. O post O desafio pós-eleitoral do Brasil: o que o Presidente Lula precisa mudar para manter a floresta amazônica de pé apareceu primeiro em Amazônia Real . "
+  },
+  {
+   "source": "Mongabay",
+   "kind": "journalism",
+   "title": "Brazil’s post-election challenge: What President Lula needs to change to keep the Amazon forest standing (commentary)",
+   "url": "https://news.mongabay.com/2026/11/brazils-post-election-challenge-what-president-lula-needs-to-change-to-keep-the-amazon-forest-standing/",
+   "date": "2026-11-11",
+   "brief": "With Brazil´s 25 October election, Amazonia narrowly escaped a catastrophic threat. Now that Flávio Bolsonaro has been defeated and President Lula reelected, those concerned with the future of Amazonia must face what needs to be done to avoid the various still-pending threats to the region.",
+   "text": "Brazil’s post-election challenge: What President Lula needs to change to keep the Amazon forest standing (commentary) With Brazil´s 25 October election, Amazonia narrowly escaped a catastrophic threat. Now that Flávio Bolsonaro has been defeated and President Lula reelected, those concerned with the future of Amazonia must face what needs to be done to avoid the various still-pending threats to the region. These include the very real possibility of the forest collapsing […]"
+  },
+  {
+   "source": "Mongabay",
+   "kind": "journalism",
+   "title": "This riverside border town is fueling an illegal gold rush",
+   "url": "https://news.mongabay.com/short-article/2026/11/this-riverside-border-town-is-fueling-an-illegal-gold-rush/",
+   "date": "2026-11-07",
+   "brief": "Mongabay’s reporter Max Radwin went to Suriname’s Amazon to investigate the advance of illegal gold mining on Indigenous territories.",
+   "text": "This riverside border town is fueling an illegal gold rush Mongabay’s reporter Max Radwin went to Suriname’s Amazon to investigate the advance of illegal gold mining on Indigenous territories. Despite a government pledge to combat the activity, Indigenous Wayana communities are facing an influx of miners who cut down the forest and pollute rivers with mercury on the border of French Guiana. To learn more […]"
   },
   {
    "source": "Mighty Earth",
@@ -342,6 +387,15 @@
    "text": "Fundos da XP e Tane Capital investem em fazendas ligadas a denúncia de grilagem na BA Fazendas de soja e algodão adquiridas por dois fundos de investimentos compensam áreas de preservação em imóvel com matrícula bloqueada pela Justiça e ocupado há gerações por comunidade tradicional, segundo a Procuradoria Geral do Estado (PGE) da Bahia The post Fundos da XP e Tane Capital investem em fazendas ligadas a denúncia de grilagem na BA appeared first on Repórter Brasil . "
   },
   {
+   "source": "Mongabay",
+   "kind": "journalism",
+   "title": "Investigations into Singapore palm oil firm find family ties to Borneo deforesters",
+   "url": "https://news.mongabay.com/2026/10/investigations-into-singapore-palm-oil-firm-find-family-ties-to-borneo-deforesters/",
+   "date": "2026-10-29",
+   "brief": "Investigations by environmental groups have found new evidence that companies linked to deforestation in Borneo are likely controlled by First Resources, a Singapore-listed plantation firm that produces palm oil marketed as sustainable.",
+   "text": "Investigations into Singapore palm oil firm find family ties to Borneo deforesters Investigations by environmental groups have found new evidence that companies linked to deforestation in Borneo are likely controlled by First Resources, a Singapore-listed plantation firm that produces palm oil marketed as sustainable. A report by Rainforest Action Network (RAN) cites shipping records, internal accounting documents and employee testimonies that link palm oil producers in Indonesia, […]"
+  },
+  {
    "source": "((o))eco",
    "kind": "journalism",
    "title": "Como mapear e rastrear o gado, a madeira e o ouro na Amazônia",
@@ -358,6 +412,15 @@
    "date": "2026-10-27",
    "brief": "“We have to elect people who won’t destroy our rights, who won’t destroy our forests, and who won’t cause the kind of impact that comes from all the talk by other politicians about, rare earths, illegal mining.\"",
    "text": "Brazil’s Vote Is a Victory for the Amazon, Environmentalists Say “We have to elect people who won’t destroy our rights, who won’t destroy our forests, and who won’t cause the kind of impact that comes from all the talk by other politicians about, rare earths, illegal mining.\" The post Brazil’s Vote Is a Victory for the Amazon, Environmentalists Say first appeared on Amazon Watch ."
+  },
+  {
+   "source": "Mongabay",
+   "kind": "journalism",
+   "title": "Organized crime is growing along highway in a pristine section of the Amazon: Study",
+   "url": "https://news.mongabay.com/short-article/2026/10/organized-crime-is-growing-along-highway-in-a-pristine-section-of-the-amazon-study/",
+   "date": "2026-10-26",
+   "brief": "Criminal organizations linked to illegal logging, illegal gold mining, land grabbing and cattle ranching now dominate large sections of land around the BR-319 highway in one of the Brazilian Amazon’s largest stretches of forest, according to a new study.",
+   "text": "Organized crime is growing along highway in a pristine section of the Amazon: Study Criminal organizations linked to illegal logging, illegal gold mining, land grabbing and cattle ranching now dominate large sections of land around the BR-319 highway in one of the Brazilian Amazon’s largest stretches of forest, according to a new study. The finding comes as Brazil is moving forward with further improvements to the controversial highway. ​The […]"
   },
   {
    "source": "Amazon Watch",
@@ -405,6 +468,15 @@
    "text": "There Is No Security in the Amazon Without Indigenous Peoples Powerful global markets for gold and cocaine are threatening the heart of the world’s largest tropical forest, and the international community is not doing enough to stop them. The post There Is No Security in the Amazon Without Indigenous Peoples first appeared on Amazon Watch ."
   },
   {
+   "source": "Mongabay",
+   "kind": "journalism",
+   "title": "Anatomy of a land grab: the law, likes, and legislator behind an Indigenous land invasion in Brazil",
+   "url": "https://news.mongabay.com/2026/10/anatomy-of-a-land-grab-the-law-likes-and-legislator-behind-an-indigenous-land-invasion-in-brazil/",
+   "date": "2026-10-19",
+   "brief": "The polished leather of Francisco “Torrinho” Torres’ shoes gleamed as he walked toward the lectern in the plenary chamber of the Pará state legislature in the Brazilian Amazon.",
+   "text": "Anatomy of a land grab: the law, likes, and legislator behind an Indigenous land invasion in Brazil The polished leather of Francisco “Torrinho” Torres’ shoes gleamed as he walked toward the lectern in the plenary chamber of the Pará state legislature in the Brazilian Amazon. The 57-year-old rancher-turned-politician moved unhurriedly as he prepared to deliver a speech that would set in motion a series of events leading to new invasions of the […]"
+  },
+  {
    "source": "((o))eco",
    "kind": "journalism",
    "title": "Bolsonaro abriu caminho para o crime organizado dominar territórios da Amazônia",
@@ -439,6 +511,15 @@
    "date": "2026-10-16",
    "brief": "\"Safeguarding Indigenous defenders is our strongest defense against environmental crime, and they must not be left to fight it alone.”",
    "text": "Amazon Indigenous Leaders Head to Vienna To Demand a Voice in Global Fight Against Organized Crime \"Safeguarding Indigenous defenders is our strongest defense against environmental crime, and they must not be left to fight it alone.” The post Amazon Indigenous Leaders Head to Vienna To Demand a Voice in Global Fight Against Organized Crime first appeared on Amazon Watch ."
+  },
+  {
+   "source": "Mongabay",
+   "kind": "journalism",
+   "title": "New tool reveals siege on Indigenous lands in Bolivia’s Amazon",
+   "url": "https://news.mongabay.com/2026/10/new-tool-reveals-siege-on-indigenous-lands-in-bolivias-amazon/",
+   "date": "2026-10-15",
+   "brief": "For most Indigenous peoples in the Bolivian Amazon, the forest is far more than a collection of trees. It is the casa grande, Spanish for “the main house”, where communities, rivers, wildlife, spiritual beings and ancestral memories coexist.",
+   "text": "New tool reveals siege on Indigenous lands in Bolivia’s Amazon For most Indigenous peoples in the Bolivian Amazon, the forest is far more than a collection of trees. It is the casa grande, Spanish for “the main house”, where communities, rivers, wildlife, spiritual beings and ancestral memories coexist. For them, conserving the forest means conserving life itself. Yet data analyzed by Amazonía Traficada (Trafficked Amazon) […]"
   },
   {
    "source": "Sumaúma",
@@ -495,6 +576,15 @@
    "text": "Garimpo no rio Madeira é autorizado pela justiça, quase dez anos depois de suspenso As licenças ambientais para exploração de ouro em cidades do sul do Amazonas estavam suspensas desde dezembro de 2017, a pedido do MPF. Elas foram liberadas pelo então governador Amazonino Mendes (1939-2023), em apoio aos garimpeiros da Coogam que exploravam ouro ilegalmente em cidades do sul do estado. A autorização das licenças, há nove anos, aconteceu após uma série de ataques sofridos por fiscais do Ibama e do ICMBio em Humaitá, em represália à operação de combate ao garimpo ilegal no rio Madeira. O post Garimpo no rio Madeira é autorizado pela justiça, quase dez anos depois de suspenso apareceu primeiro em Amazônia Real . "
   },
   {
+   "source": "Mongabay",
+   "kind": "journalism",
+   "title": "To tackle environmental crime, track profits through the whole supply chain (commentary)",
+   "url": "https://news.mongabay.com/2026/09/to-tackle-environmental-crime-track-profits-through-the-whole-supply-chain-commentary/",
+   "date": "2026-09-25",
+   "brief": "The world has spent a decade trying to put a price on nature. Forests have become carbon sinks, while wetlands are increasingly described as natural infrastructure. Biodiversity is also being drawn into financial markets.",
+   "text": "To tackle environmental crime, track profits through the whole supply chain (commentary) The world has spent a decade trying to put a price on nature. Forests have become carbon sinks, while wetlands are increasingly described as natural infrastructure. Biodiversity is also being drawn into financial markets. Governments and investors have poured billions into carbon markets and conservation finance, including green bonds. Around them, a financial system is […]"
+  },
+  {
    "source": "Amazon Watch",
    "kind": "ngo",
    "title": "Rubio’s Regional Tour Doubles Down on Failed Militarized Approach to the Amazon",
@@ -511,6 +601,15 @@
    "date": "2026-09-05",
    "brief": "\"We are defending the life of the entire planet, that is why we ask ourselves: will we one day make a soup of gold or a soup of dollars?\"",
    "text": "Amazon Indigenous Community Turns Resistance to Illegal Gold Mining Into a Global Anthem \"We are defending the life of the entire planet, that is why we ask ourselves: will we one day make a soup of gold or a soup of dollars?\" The post Amazon Indigenous Community Turns Resistance to Illegal Gold Mining Into a Global Anthem first appeared on Amazon Watch ."
+  },
+  {
+   "source": "Mongabay",
+   "kind": "journalism",
+   "title": "Invaders storm Indigenous Amazon land, threatening isolated people",
+   "url": "https://news.mongabay.com/2026/09/invaders-storm-indigenous-amazon-land-threatening-isolated-people/",
+   "date": "2026-09-02",
+   "brief": "Nearly 200 people have invaded the Ituna/Itatá Indigenous Land in Brazil’s Pará state since mid‑August, smashing through the Indigenous Affairs Agency (Funai)’s gates, tearing down warning signs and setting up camps inside a territory reserved for uncontacted Indigenous peoples.",
+   "text": "Invaders storm Indigenous Amazon land, threatening isolated people Nearly 200 people have invaded the Ituna/Itatá Indigenous Land in Brazil’s Pará state since mid‑August, smashing through the Indigenous Affairs Agency (Funai)’s gates, tearing down warning signs and setting up camps inside a territory reserved for uncontacted Indigenous peoples. The surge followed the creation of the Bacajaí Environmental Protection Area (APA Bacajaí) under a new […]"
   },
   {
    "source": "Amazônia Real",
