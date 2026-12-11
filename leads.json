@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-10T20:55:40Z",
+ "updated": "2026-12-11T21:59:48Z",
  "days": 120,
- "count": 52,
+ "count": 55,
  "sources": [
   {
    "name": "Mongabay",
@@ -153,13 +153,22 @@
  ],
  "leads": [
   {
-   "source": "Sumaúma",
+   "source": "((o))eco",
    "kind": "journalism",
-   "title": "Agro é fogo: o gado, a soja e os bilhões de reais associados às terras que queimam na Amazônia",
-   "url": "https://sumauma.com/en/agro-e-fogo-o-gado-a-soja-e-os-bilhoes-de-reais-associados-as-terras-que-queimam-na-amazonia/",
-   "date": "2026-12-10",
-   "brief": "Levantamento de SUMAÚMA revela que quase metade dos focos de calor no Pará ocorreu em imóveis cadastrados como propriedades ou posses particulares; mais de 7 mil desses imóveis têm declarantes ligados à movimentação de gado",
-   "text": "Agro é fogo: o gado, a soja e os bilhões de reais associados às terras que queimam na Amazônia Levantamento de SUMAÚMA revela que quase metade dos focos de calor no Pará ocorreu em imóveis cadastrados como propriedades ou posses particulares; mais de 7 mil desses imóveis têm declarantes ligados à movimentação de gado"
+   "title": "Grilagem de terras avança junto com a devastação do Cerrado no Matopiba",
+   "url": "https://oeco.org.br/noticias/grilagem-de-terras-avanca-junto-com-a-devastacao-do-cerrado-no-matopiba/",
+   "date": "2026-12-11",
+   "brief": "Pesquisa identifica quase 493 mil hectares de áreas griladas e pelo menos 278 mil hectares desmatados em quatro territórios tradicionais da região",
+   "text": "Grilagem de terras avança junto com a devastação do Cerrado no Matopiba Pesquisa identifica quase 493 mil hectares de áreas griladas e pelo menos 278 mil hectares desmatados em quatro territórios tradicionais da região"
+  },
+  {
+   "source": "Greenpeace International",
+   "kind": "ngo",
+   "title": "Amazon Sentinel: monitoring and exposing the destruction caused by illegal mining",
+   "url": "https://www.greenpeace.org/international/story/87854/amazon-sentinel-monitoring-and-exposing-the-destruction-caused-by-illegal-mining/",
+   "date": "2026-12-11",
+   "brief": "Developed by Greenpeace Brazil, this tool uses satellite imagery and automated alerts to identify threats posed by mining and illegal gold mining (garimpo) to Amazonian forests, rivers and Indigenous territories.",
+   "text": "Amazon Sentinel: monitoring and exposing the destruction caused by illegal mining Developed by Greenpeace Brazil, this tool uses satellite imagery and automated alerts to identify threats posed by mining and illegal gold mining (garimpo) to Amazonian forests, rivers and Indigenous territories."
   },
   {
    "source": "Amazon Watch",
@@ -351,6 +360,15 @@
    "text": "Criminal deforestation: Beef giant JBS and its financial backers face coordinated transnational legal actions alleging money laundering The post Criminal deforestation: Beef giant JBS and its financial backers face coordinated transnational legal actions alleging money laundering appeared first on Mighty Earth . "
   },
   {
+   "source": "Mongabay",
+   "kind": "journalism",
+   "title": "Money laundering complaints target JBS, Barclays over profits linked to illegal deforestation",
+   "url": "https://news.mongabay.com/short-article/2026/11/money-laundering-complaints-target-jbs-barclays-over-profits-linked-to-illegal-deforestation/",
+   "date": "2026-11-05",
+   "brief": "A coalition of legal and environmental groups has filed money laundering complaints against JBS, the world’s largest meat processor, and 12 financial institutions, investors and advisers, including the U.K. bank Barclays.",
+   "text": "Money laundering complaints target JBS, Barclays over profits linked to illegal deforestation A coalition of legal and environmental groups has filed money laundering complaints against JBS, the world’s largest meat processor, and 12 financial institutions, investors and advisers, including the U.K. bank Barclays. The complaints allegedly tie JBS profits to illegal deforestation in the Brazilian Amazon. The Transnational Legal Coalition filed 14 complaints with prosecutors and financial […]"
+  },
+  {
    "source": "Repórter Brasil",
    "kind": "journalism",
    "title": "Posicionamento da JBS para reportagem sobre denúncias de lavagem de dinheiro ligada a desmatamento ilegal",
@@ -403,6 +421,15 @@
    "date": "2026-10-28",
    "brief": "Existem hoje três principais frentes de desmatamento na Amazônia: a pecuária, a exploração ilegal de madeira e o garimpo",
    "text": "Como mapear e rastrear o gado, a madeira e o ouro na Amazônia Existem hoje três principais frentes de desmatamento na Amazônia: a pecuária, a exploração ilegal de madeira e o garimpo"
+  },
+  {
+   "source": "Mongabay",
+   "kind": "journalism",
+   "title": "New report maps widespread criminal presence across six Amazonian countries",
+   "url": "https://news.mongabay.com/short-article/2026/10/new-report-maps-widespread-criminal-presence-across-six-amazonian-countries/",
+   "date": "2026-10-27",
+   "brief": "New mapping by Amazon Underworld finds that criminal networks or armed groups operate in nearly three-fifths of Amazon municipalities across the six countries surveyed, which include Bolivia, Brazil, Colombia, Ecuador, Peru and Venezuela.",
+   "text": "New report maps widespread criminal presence across six Amazonian countries New mapping by Amazon Underworld finds that criminal networks or armed groups operate in nearly three-fifths of Amazon municipalities across the six countries surveyed, which include Bolivia, Brazil, Colombia, Ecuador, Peru and Venezuela. Of the 1,310 municipalities examined, researchers found illicit actors in 768 of them, or 59%. Colombia had the highest proportion of affected […]"
   },
   {
    "source": "Amazon Watch",
