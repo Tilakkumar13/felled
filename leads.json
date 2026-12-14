@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13T19:58:14Z",
+ "updated": "2026-12-14T22:45:04Z",
  "days": 120,
- "count": 55,
+ "count": 56,
  "sources": [
   {
    "name": "Mongabay",
@@ -152,6 +152,33 @@
   }
  ],
  "leads": [
+  {
+   "source": "Mongabay",
+   "kind": "journalism",
+   "title": "America’s RV industry linked to deforestation in Indonesian Borneo, investigation finds",
+   "url": "https://news.mongabay.com/2026/12/americas-rv-industry-linked-to-deforestation-in-indonesian-borneo-investigation-finds/",
+   "date": "2026-12-14",
+   "brief": "JAKARTA — American recreational vehicle (RV) makers sell the promise of getting closer to nature. But a new investigation by two environmental groups suggests that the plywood used in their vehicles may be contributing to the destruction of some of the world’s most biodiverse forests.",
+   "text": "America’s RV industry linked to deforestation in Indonesian Borneo, investigation finds JAKARTA — American recreational vehicle (RV) makers sell the promise of getting closer to nature. But a new investigation by two environmental groups suggests that the plywood used in their vehicles may be contributing to the destruction of some of the world’s most biodiverse forests. The investigation links three Indonesian plywood mills supplying the North […]"
+  },
+  {
+   "source": "((o))eco",
+   "kind": "journalism",
+   "title": "“Grilagem de terras avança junto com a devastação do Cerrado no Matopiba” e mais",
+   "url": "https://oeco.org.br/mailing/grilagem-de-terras-avanca-junto-com-a-devastacao-do-cerrado-no-matopiba-e-mais/",
+   "date": "2026-12-14",
+   "brief": "Pesquisa identifica quase 493 mil hectares de áreas griladas e pelo menos 278 mil hectares desmatados em quatro territórios tradicionais da região",
+   "text": "“Grilagem de terras avança junto com a devastação do Cerrado no Matopiba” e mais Pesquisa identifica quase 493 mil hectares de áreas griladas e pelo menos 278 mil hectares desmatados em quatro territórios tradicionais da região"
+  },
+  {
+   "source": "Amazônia Real",
+   "kind": "journalism",
+   "title": "STF mantém censura e indenização contra a Amazônia Real",
+   "url": "https://amazoniareal.com.br/stf-mantem-censura-e-indenizacao-contra-a-amazonia-real/",
+   "date": "2026-12-14",
+   "brief": "Reportagem publicada pela agência, que foi obrigada pela Justiça a removê-la, revelava que festas foram promovidas em iates de luxo pelos rios do Amazonas em plena pandemia de Covid-19, quando eram proibidas aglomerações.",
+   "text": "STF mantém censura e indenização contra a Amazônia Real Reportagem publicada pela agência, que foi obrigada pela Justiça a removê-la, revelava que festas foram promovidas em iates de luxo pelos rios do Amazonas em plena pandemia de Covid-19, quando eram proibidas aglomerações. Dois iates de luxo contratados pela Amazon Immersion são de propriedade da empresa WL Sistema Amazonenses, que tem como sócios os empresários Waldery e Daniel Areosa. Segundo o 9º Distrito Naval, subordinado à Marinha do Brasil, não foi encontrado registro de um dos iates e um inquérito foi aberto para investigar o caso. Os empresários contestaram essa versão na Justiça e apresentaram um registro da Capitania dos Portos. Nos últimos quatros anos, o 9º Distrito Naval não esclareceu a divergência e nem questionou a reportagem. Hoje (14), após a publicação desta matéria, o órgão enviou uma nota nota oficial. Segundo a Marinha, as apurações do inquérito não constataram infrações às normas de segurança do tráfego aquaviário. A nota informa que \"a solicitação da reportagem, respondida em abril de 2021, teve como referência a embarcação 'Ana Beatriz' e não a 'Anna Beatriz I'.\" Leia a íntegra na matéria. O post STF mantém censura e indenização contra a Amazônia Real apareceu primeiro em Amazônia Real . "
+  },
   {
    "source": "((o))eco",
    "kind": "journalism",
@@ -423,15 +450,6 @@
    "text": "Como mapear e rastrear o gado, a madeira e o ouro na Amazônia Existem hoje três principais frentes de desmatamento na Amazônia: a pecuária, a exploração ilegal de madeira e o garimpo"
   },
   {
-   "source": "Mongabay",
-   "kind": "journalism",
-   "title": "New report maps widespread criminal presence across six Amazonian countries",
-   "url": "https://news.mongabay.com/short-article/2026/10/new-report-maps-widespread-criminal-presence-across-six-amazonian-countries/",
-   "date": "2026-10-27",
-   "brief": "New mapping by Amazon Underworld finds that criminal networks or armed groups operate in nearly three-fifths of Amazon municipalities across the six countries surveyed, which include Bolivia, Brazil, Colombia, Ecuador, Peru and Venezuela.",
-   "text": "New report maps widespread criminal presence across six Amazonian countries New mapping by Amazon Underworld finds that criminal networks or armed groups operate in nearly three-fifths of Amazon municipalities across the six countries surveyed, which include Bolivia, Brazil, Colombia, Ecuador, Peru and Venezuela. Of the 1,310 municipalities examined, researchers found illicit actors in 768 of them, or 59%. Colombia had the highest proportion of affected […]"
-  },
-  {
    "source": "Amazon Watch",
    "kind": "ngo",
    "title": "Brazil’s Vote Is a Victory for the Amazon, Environmentalists Say",
@@ -583,15 +601,6 @@
    "date": "2026-10-12",
    "brief": "Paulo Paulino Guajajara defended his people’s territory as a member of the Forest Guardians in the Brazilian Amazon. In 2019, illegal loggers murdered him.",
    "text": "Honoring the Indigenous Earth Defenders Who Protect the Amazon Paulo Paulino Guajajara defended his people’s territory as a member of the Forest Guardians in the Brazilian Amazon. In 2019, illegal loggers murdered him. The post Honoring the Indigenous Earth Defenders Who Protect the Amazon first appeared on Amazon Watch ."
-  },
-  {
-   "source": "Amazônia Real",
-   "kind": "journalism",
-   "title": "Adaptação climática é por conta própria no Amazonas",
-   "url": "https://amazoniareal.com.br/adaptacao-climatica-e-por-conta-propria-no-amazonas/",
-   "date": "2026-10-02",
-   "brief": "Enquanto o governo estadual elabora o plano de adaptação climática, comunidades indígenas e ribeirinhas criam estratégias independentes, e com os próprios recursos, para enfrentar a seca e calor agravados pelo ‘Super El Niño’.",
-   "text": "Adaptação climática é por conta própria no Amazonas Enquanto o governo estadual elabora o plano de adaptação climática, comunidades indígenas e ribeirinhas criam estratégias independentes, e com os próprios recursos, para enfrentar a seca e calor agravados pelo ‘Super El Niño’. Eles também sentem os impactos dos crimes ambientais dos desmatamentos, das queimadas e da fumaça tóxica, no entorno de Manaus e na região sul do estado - área de influência da BR 319. O governo Lula enviará brigadistas e um helicóptero com helibalde (reservatório flexível) para combater o fogo, mas o governo de Roberto Cidade dispensou os combatentes do Projeto de Resposta em Ações Integradas para Atuação em Situações de Desastres (Respad), segundo o Ministério do Meio Ambiente. O post Adaptação climática é por conta própria no Amazonas apareceu primeiro em Amazônia Real . "
   },
   {
    "source": "Amazônia Real",
