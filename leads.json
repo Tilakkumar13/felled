@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-17T11:42:36Z",
+ "updated": "2026-12-18T11:22:25Z",
  "days": 120,
- "count": 56,
+ "count": 55,
  "sources": [
   {
    "name": "Mongabay",
@@ -152,15 +152,6 @@
   }
  ],
  "leads": [
-  {
-   "source": "Mongabay",
-   "kind": "journalism",
-   "title": "Peru reveals route for bioceanic railway to Brazil through the Amazon",
-   "url": "https://news.mongabay.com/2026/12/peru-bioceanic-railway-brazil-amazon/",
-   "date": "2026-12-16",
-   "brief": "The Southern Interoceanic Highway, a roughly 2,600-kilometer (1,600-mile) road connecting Peru to Brazil, has been beset by scandal, labeled by some as “the most corrupt highway in the world”.",
-   "text": "Peru reveals route for bioceanic railway to Brazil through the Amazon The Southern Interoceanic Highway, a roughly 2,600-kilometer (1,600-mile) road connecting Peru to Brazil, has been beset by scandal, labeled by some as “the most corrupt highway in the world”. Long enough to cover a distance such as the entire Mexico-United States border, its construction led to the imprisonment of former President Alejandro Toledo in 2024. […]"
-  },
   {
    "source": "Repórter Brasil",
    "kind": "journalism",
