@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T12:43:59Z",
+ "updated": "2026-12-23T12:21:48Z",
  "days": 120,
- "count": 54,
+ "count": 55,
  "sources": [
   {
    "name": "Mongabay",
@@ -152,6 +152,15 @@
   }
  ],
  "leads": [
+  {
+   "source": "((o))eco",
+   "kind": "journalism",
+   "title": "Pinheiros exóticos podem alterar comunidades de artrópodes no Cerrado, aponta estudo",
+   "url": "https://oeco.org.br/salada-verde/pinheiros-exoticos-podem-alterar-comunidades-de-artropodes-no-cerrado-aponta-estudo/",
+   "date": "2026-12-23",
+   "brief": "Artigo identifica como a estrutura da vegetação, a sazonalidade e as condições do solo influenciam os artrópodes de serapilheira, grupo afetado pela invasão de Pinus",
+   "text": "Pinheiros exóticos podem alterar comunidades de artrópodes no Cerrado, aponta estudo Artigo identifica como a estrutura da vegetação, a sazonalidade e as condições do solo influenciam os artrópodes de serapilheira, grupo afetado pela invasão de Pinus"
+  },
   {
    "source": "Repórter Brasil",
    "kind": "journalism",
