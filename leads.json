@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-24T12:31:17Z",
+ "updated": "2026-12-25T12:16:57Z",
  "days": 120,
- "count": 31,
+ "count": 35,
  "sources": [
   {
    "name": "Mongabay",
@@ -180,24 +180,6 @@
    "text": "Em quatro décadas, a maioria dos 58 massacres no campo ficou impune no Brasil, aponta estudo Tendo a grilagem como impulsionadora da violência, a Amazônia lidera com 84,5% dos casos, concentrados no Arco do Desmatamento. A pesquisa traçou um diagnóstico de 1985 a 2022"
   },
   {
-   "source": "Mongabay",
-   "kind": "journalism",
-   "title": "New York governor rejects proposed ban on tropical rainforest wood for public projects",
-   "url": "https://news.mongabay.com/2026/12/new-york-governor-rejects-proposed-ban-on-tropical-rainforest-wood-for-public-projects/",
-   "date": "2026-12-15",
-   "brief": "This story was produced in partnership with the Pulitzer Center’s Rainforest Investigations Network. As governments around the world face rising pressure to clean up their supply chains, Gov. Kathy Hochul in the U.S.",
-   "text": "New York governor rejects proposed ban on tropical rainforest wood for public projects This story was produced in partnership with the Pulitzer Center’s Rainforest Investigations Network. As governments around the world face rising pressure to clean up their supply chains, Gov. Kathy Hochul in the U.S. state of New York rejected a bill on Monday night that would stop state government contractors from purchasing wood from tropical rainforests […]"
-  },
-  {
-   "source": "Mongabay",
-   "kind": "journalism",
-   "title": "America’s RV industry linked to deforestation in Indonesian Borneo, investigation finds",
-   "url": "https://news.mongabay.com/2026/12/americas-rv-industry-linked-to-deforestation-in-indonesian-borneo-investigation-finds/",
-   "date": "2026-12-14",
-   "brief": "JAKARTA — American recreational vehicle (RV) makers sell the promise of getting closer to nature. But a new investigation by two environmental groups suggests that the plywood used in their vehicles may be contributing to the destruction of some of the world’s most biodiverse forests.",
-   "text": "America’s RV industry linked to deforestation in Indonesian Borneo, investigation finds JAKARTA — American recreational vehicle (RV) makers sell the promise of getting closer to nature. But a new investigation by two environmental groups suggests that the plywood used in their vehicles may be contributing to the destruction of some of the world’s most biodiverse forests. The investigation links three Indonesian plywood mills supplying the North […]"
-  },
-  {
    "source": "((o))eco",
    "kind": "journalism",
    "title": "“Grilagem de terras avança junto com a devastação do Cerrado no Matopiba” e mais",
@@ -205,6 +187,15 @@
    "date": "2026-12-14",
    "brief": "Pesquisa identifica quase 493 mil hectares de áreas griladas e pelo menos 278 mil hectares desmatados em quatro territórios tradicionais da região",
    "text": "“Grilagem de terras avança junto com a devastação do Cerrado no Matopiba” e mais Pesquisa identifica quase 493 mil hectares de áreas griladas e pelo menos 278 mil hectares desmatados em quatro territórios tradicionais da região"
+  },
+  {
+   "source": "Amazônia Real",
+   "kind": "journalism",
+   "title": "STF mantém censura e indenização contra a Amazônia Real",
+   "url": "https://amazoniareal.com.br/stf-mantem-censura-e-indenizacao-contra-a-amazonia-real/",
+   "date": "2026-12-14",
+   "brief": "Reportagem publicada pela agência, que foi obrigada pela Justiça a removê-la, revelava que festas foram promovidas em iates de luxo pelos rios do Amazonas em plena pandemia de Covid-19, quando eram proibidas aglomerações.",
+   "text": "STF mantém censura e indenização contra a Amazônia Real Reportagem publicada pela agência, que foi obrigada pela Justiça a removê-la, revelava que festas foram promovidas em iates de luxo pelos rios do Amazonas em plena pandemia de Covid-19, quando eram proibidas aglomerações. Dois iates de luxo contratados pela Amazon Immersion são de propriedade da empresa WL Sistema Amazonenses, que tem como sócios os empresários Waldery e Daniel Areosa. Segundo o 9º Distrito Naval, subordinado à Marinha do Brasil, não foi encontrado registro de um dos iates e um inquérito foi aberto para investigar o caso. Os empresários contestaram essa versão na Justiça e apresentaram um registro da Capitania dos Portos. Nos últimos quatros anos, o 9º Distrito Naval não esclareceu a divergência e nem questionou a reportagem. Hoje (14), após a publicação desta matéria, o órgão enviou uma nota oficial. Segundo a Marinha, as apurações do inquérito não constataram infrações às normas de segurança do tráfego aquaviário. A nota informa que \"a solicitação da reportagem, respondida em abril de 2021, teve como referência a embarcação 'Ana Beatriz' e não a 'Anna Beatriz I'.\" Leia a íntegra na matéria. O post STF mantém censura e indenização contra a Amazônia Real apareceu primeiro em Amazônia Real . "
   },
   {
    "source": "((o))eco",
@@ -306,13 +297,13 @@
    "text": "Da exploração ilegal ao tráfico internacional: a nova face da violência na Amazônia O episódio investiga a relação entre a expansão dos crimes ambientais, o crime organizado e a transformação dos padrões de violência na Amazônia"
   },
   {
-   "source": "Mongabay",
+   "source": "Amazônia Real",
    "kind": "journalism",
-   "title": "Honduras declares ‘environmental emergency’ in Río Plátano Biosphere Reserve",
-   "url": "https://news.mongabay.com/short-article/2026/11/honduras-declares-environmental-emergency-in-rio-platano-biosphere-reserve/",
-   "date": "2026-11-13",
-   "brief": "Deforestation, organized crime and the expansion of cattle ranching have led the government in Honduras to announce an “environmental emergency” in the Río Plátano Biosphere Reserve, the largest protected area in the country. The 36-month emergency, issued as a presidential decree on Nov.",
-   "text": "Honduras declares ‘environmental emergency’ in Río Plátano Biosphere Reserve Deforestation, organized crime and the expansion of cattle ranching have led the government in Honduras to announce an “environmental emergency” in the Río Plátano Biosphere Reserve, the largest protected area in the country. The 36-month emergency, issued as a presidential decree on Nov. 10, will devote 1.5 billion Honduran lempiras (more than $55 million) over […]"
+   "title": "O desafio pós-eleitoral do Brasil: o que o Presidente Lula precisa mudar para manter a floresta amazônica de pé",
+   "url": "https://amazoniareal.com.br/o-desafio-pos-eleitoral-do-brasil-o-que-o-presidente-lula-precisa-mudar-para-manter-a-floresta-amazonica-de-pe/",
+   "date": "2026-11-12",
+   "brief": "O estudo de Philip M. Fearnside alerta que a preservação da Amazônia e a prevenção do colapso climático global exigem ações urgentes do governo brasileiro em três frentes principais: combustíveis fósseis, desmatamento e degradação florestal.",
+   "text": "O desafio pós-eleitoral do Brasil: o que o Presidente Lula precisa mudar para manter a floresta amazônica de pé O estudo de Philip M. Fearnside alerta que a preservação da Amazônia e a prevenção do colapso climático global exigem ações urgentes do governo brasileiro em três frentes principais: combustíveis fósseis, desmatamento e degradação florestal. Na área energética, embora incentive debates globais de transição, o país mantém a dependência dos combustíveis fósseis e avança com a abertura de novos campos de exploração, como o projeto na foz do Amazonas. Para conter o desmatamento, o autor destaca a necessidade de fortalecer as medidas de fiscalização e reavaliar projetos de infraestrutura de alto impacto, como a pavimentação da rodovia BR-319, que ameaça abrir o bloco florestal Trans-Purus à exploração. O post O desafio pós-eleitoral do Brasil: o que o Presidente Lula precisa mudar para manter a floresta amazônica de pé apareceu primeiro em Amazônia Real . "
   },
   {
    "source": "Mongabay",
@@ -324,13 +315,13 @@
    "text": "Brazil’s post-election challenge: What President Lula needs to change to keep the Amazon forest standing (commentary) With Brazil´s 25 October election, Amazonia narrowly escaped a catastrophic threat. Now that Flávio Bolsonaro has been defeated and President Lula reelected, those concerned with the future of Amazonia must face what needs to be done to avoid the various still-pending threats to the region. These include the very real possibility of the forest collapsing […]"
   },
   {
-   "source": "Mongabay",
+   "source": "Amazônia Real",
    "kind": "journalism",
-   "title": "Money laundering complaints target JBS, Barclays over profits linked to illegal deforestation",
-   "url": "https://news.mongabay.com/short-article/2026/11/money-laundering-complaints-target-jbs-barclays-over-profits-linked-to-illegal-deforestation/",
+   "title": "Desmatamento e um futuro perigoso em Lábrea – 9: O significado dos resultados",
+   "url": "https://amazoniareal.com.br/desmatamento-e-um-futuro-perigoso-em-labrea-9-o-significado-dos-resultados/",
    "date": "2026-11-05",
-   "brief": "A coalition of legal and environmental groups has filed money laundering complaints against JBS, the world’s largest meat processor, and 12 financial institutions, investors and advisers, including the U.K. bank Barclays.",
-   "text": "Money laundering complaints target JBS, Barclays over profits linked to illegal deforestation A coalition of legal and environmental groups has filed money laundering complaints against JBS, the world’s largest meat processor, and 12 financial institutions, investors and advisers, including the U.K. bank Barclays. The complaints allegedly tie JBS profits to illegal deforestation in the Brazilian Amazon. The Transnational Legal Coalition filed 14 complaints with prosecutors and financial […]"
+   "brief": "O desmatamento na porção sul do município de Lábrea, município do Amazonas, vem se intensificando rapidamente ao longo de estradas secundárias, impulsionado pelo enfraquecimento da fiscalização ambiental, pela grilagem de terras e pela extração ilegal de madeira.",
+   "text": "Desmatamento e um futuro perigoso em Lábrea – 9: O significado dos resultados O desmatamento na porção sul do município de Lábrea, município do Amazonas, vem se intensificando rapidamente ao longo de estradas secundárias, impulsionado pelo enfraquecimento da fiscalização ambiental, pela grilagem de terras e pela extração ilegal de madeira. Essa expansão não ocorre de forma uniforme, apresentando estágios avançados de ocupação nas divisas com Rondônia e Acre e ameaçando florestas preservadas ao norte e a oeste, como a região Trans-Purus. O post Desmatamento e um futuro perigoso em Lábrea – 9: O significado dos resultados apareceu primeiro em Amazônia Real . "
   },
   {
    "source": "Repórter Brasil",
@@ -367,6 +358,15 @@
    "date": "2026-10-26",
    "brief": "Criminal organizations linked to illegal logging, illegal gold mining, land grabbing and cattle ranching now dominate large sections of land around the BR-319 highway in one of the Brazilian Amazon’s largest stretches of forest, according to a new study.",
    "text": "Organized crime is growing along highway in a pristine section of the Amazon: Study Criminal organizations linked to illegal logging, illegal gold mining, land grabbing and cattle ranching now dominate large sections of land around the BR-319 highway in one of the Brazilian Amazon’s largest stretches of forest, according to a new study. The finding comes as Brazil is moving forward with further improvements to the controversial highway. ​The […]"
+  },
+  {
+   "source": "Amazônia Real",
+   "kind": "journalism",
+   "title": "Desmatamento e um futuro perigoso em Lábrea – 8: interpretação dos resultados",
+   "url": "https://amazoniareal.com.br/desmatamento-e-um-futuro-perigoso-em-labrea-8-interpretacao-dos-resultados/",
+   "date": "2026-10-21",
+   "brief": "Este texto encerra a série sobre estudos realizados no município de Lábrea, do Amazonas. As pesquisas analisaram padrões de desmatamento, identificando a dinâmica, a trajetória, a expansão e intensificação, abordando a pressão da ocupações por grilagem e avanço da pecuária.",
+   "text": "Desmatamento e um futuro perigoso em Lábrea – 8: interpretação dos resultados Este texto encerra a série sobre estudos realizados no município de Lábrea, do Amazonas. As pesquisas analisaram padrões de desmatamento, identificando a dinâmica, a trajetória, a expansão e intensificação, abordando a pressão da ocupações por grilagem e avanço da pecuária. O post Desmatamento e um futuro perigoso em Lábrea – 8: interpretação dos resultados apareceu primeiro em Amazônia Real . "
   },
   {
    "source": "Mongabay",
@@ -414,6 +414,33 @@
    "text": "Cattle, soybeans and mining: Bolsonaro’s surrogates in the Amazon Support for the far right candidate follows the frontiers of deforestation, ranching, soybean farming, and illegal mining. Where the Forest is more intact, voters are more likely to favour Lula"
   },
   {
+   "source": "Amazônia Real",
+   "kind": "journalism",
+   "title": "Amazônia Real tem um lado: defesa das populações, da liberdade e da democracia",
+   "url": "https://amazoniareal.com.br/amazonia-real-tem-um-lado-defesa-das-populacoes-da-liberdade-e-da-democracia/",
+   "date": "2026-10-15",
+   "brief": "A Amazônia Real divulga seu posicionamento nestas eleições presidenciais. Diante de sério risco de retrocessos e ameaças à liberdade de imprensa, à democracia e às populações amazônicas com uma eventual vitória de um candidato da extrema-direita, a agência manifesta apoio à reeleição de Lula.",
+   "text": "Amazônia Real tem um lado: defesa das populações, da liberdade e da democracia A Amazônia Real divulga seu posicionamento nestas eleições presidenciais. Diante de sério risco de retrocessos e ameaças à liberdade de imprensa, à democracia e às populações amazônicas com uma eventual vitória de um candidato da extrema-direita, a agência manifesta apoio à reeleição de Lula. A Amazônia Real é uma mídia que nasceu há 13 anos e produz jornalismo ouvindo as lideranças amazônicas, influenciando e pautando outros veículos da imprensa. Nosso compromisso ético é com estes grupos sociais. Não aceitamos interferências, imposições de interesses políticos e econômicos e qualquer espécie de censura. O post Amazônia Real tem um lado: defesa das populações, da liberdade e da democracia apareceu primeiro em Amazônia Real . "
+  },
+  {
+   "source": "Amazônia Real",
+   "kind": "journalism",
+   "title": "Juíza intima União e Estados sobre incêndios na Amazônia",
+   "url": "https://amazoniareal.com.br/juiza-intima-uniao-e-estados-sobre-incendios-na-amazonia/",
+   "date": "2026-10-13",
+   "brief": "A decisão fixou prazo de dez dias para que os réus esclareçam seus planos e para apurar eventual omissão ou recusa de ajuda. O processo ocorre em meio à desinformação divulgada pelo comandante dos Bombeiros do Amazonas, que acusou o governo Lula de negar apoio.",
+   "text": "Juíza intima União e Estados sobre incêndios na Amazônia A decisão fixou prazo de dez dias para que os réus esclareçam seus planos e para apurar eventual omissão ou recusa de ajuda. O processo ocorre em meio à desinformação divulgada pelo comandante dos Bombeiros do Amazonas, que acusou o governo Lula de negar apoio. Órgãos federais desmentiram a declaração e revelaram que o próprio governo estadual dispensou o auxílio federal oferecido. Em sobrevoo na região, ministros constataram que os incêndios são criminosos e têm origem direta em áreas preservadas da floresta. O post Juíza intima União e Estados sobre incêndios na Amazônia apareceu primeiro em Amazônia Real . "
+  },
+  {
+   "source": "Amazônia Real",
+   "kind": "journalism",
+   "title": "Garimpo no rio Madeira é autorizado pela justiça, quase dez anos depois de suspenso",
+   "url": "https://amazoniareal.com.br/garimpo-no-rio-madeira-e-autorizado-pela-justica-quase-dez-anos-depois-de-suspenso/",
+   "date": "2026-09-30",
+   "brief": "As licenças ambientais para exploração de ouro em cidades do sul do Amazonas estavam suspensas desde dezembro de 2017, a pedido do MPF.",
+   "text": "Garimpo no rio Madeira é autorizado pela justiça, quase dez anos depois de suspenso As licenças ambientais para exploração de ouro em cidades do sul do Amazonas estavam suspensas desde dezembro de 2017, a pedido do MPF. Elas foram liberadas pelo então governador Amazonino Mendes (1939-2023), em apoio aos garimpeiros da Coogam que exploravam ouro ilegalmente em cidades do sul do estado. A autorização das licenças, há nove anos, aconteceu após uma série de ataques sofridos por fiscais do Ibama e do ICMBio em Humaitá, em represália à operação de combate ao garimpo ilegal no rio Madeira. O post Garimpo no rio Madeira é autorizado pela justiça, quase dez anos depois de suspenso apareceu primeiro em Amazônia Real . "
+  },
+  {
    "source": "Mongabay",
    "kind": "journalism",
    "title": "To tackle environmental crime, track profits through the whole supply chain (commentary)",
@@ -430,6 +457,15 @@
    "date": "2026-09-02",
    "brief": "Nearly 200 people have invaded the Ituna/Itatá Indigenous Land in Brazil’s Pará state since mid‑August, smashing through the Indigenous Affairs Agency (Funai)’s gates, tearing down warning signs and setting up camps inside a territory reserved for uncontacted Indigenous peoples.",
    "text": "Invaders storm Indigenous Amazon land, threatening isolated people Nearly 200 people have invaded the Ituna/Itatá Indigenous Land in Brazil’s Pará state since mid‑August, smashing through the Indigenous Affairs Agency (Funai)’s gates, tearing down warning signs and setting up camps inside a territory reserved for uncontacted Indigenous peoples. The surge followed the creation of the Bacajaí Environmental Protection Area (APA Bacajaí) under a new […]"
+  },
+  {
+   "source": "Amazônia Real",
+   "kind": "journalism",
+   "title": "Desmatamento e um futuro perigoso em Lábrea – 1: introdução à série",
+   "url": "https://amazoniareal.com.br/desmatamento-e-um-futuro-perigoso-em-labrea-1-introducao-a-serie/",
+   "date": "2026-09-02",
+   "brief": "Em nova série, autores alertam sobre os impactos ambientais na região de Lábrea, município localizado em área de forte pressão de desmatamento e crimes ambientais, e cujas ocupações podem se estender à região Trans-Purus.",
+   "text": "Desmatamento e um futuro perigoso em Lábrea – 1: introdução à série Em nova série, autores alertam sobre os impactos ambientais na região de Lábrea, município localizado em área de forte pressão de desmatamento e crimes ambientais, e cujas ocupações podem se estender à região Trans-Purus. A perda de floresta nessa região seria catastrófica para o Brasil, pois ela é crucial para a reciclagem da água que é transportada para São Paulo e outras partes do sudeste e sul do Brasil pelos “rios voadores”. O post Desmatamento e um futuro perigoso em Lábrea – 1: introdução à série apareceu primeiro em Amazônia Real . "
   }
  ]
 }
