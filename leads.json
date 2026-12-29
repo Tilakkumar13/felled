@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:22:30Z",
+ "updated": "2026-12-29T13:34:57Z",
  "days": 120,
  "count": 54,
  "sources": [
@@ -152,6 +152,15 @@
   }
  ],
  "leads": [
+  {
+   "source": "((o))eco",
+   "kind": "journalism",
+   "title": "Quem perde quando uma floresta pública vira fumaça?",
+   "url": "https://oeco.org.br/analises/quem-perde-quando-uma-floresta-publica-vira-fumaca/",
+   "date": "2026-12-29",
+   "brief": "Enquanto não há uma decisão do poder público, as florestas públicas não destinadas permanecem vulneráveis à grilagem, às queimadas e ao desmatamento",
+   "text": "Quem perde quando uma floresta pública vira fumaça? Enquanto não há uma decisão do poder público, as florestas públicas não destinadas permanecem vulneráveis à grilagem, às queimadas e ao desmatamento"
+  },
   {
    "source": "((o))eco",
    "kind": "journalism",
@@ -502,15 +511,6 @@
    "date": "2026-10-19",
    "brief": "The polished leather of Francisco “Torrinho” Torres’ shoes gleamed as he walked toward the lectern in the plenary chamber of the Pará state legislature in the Brazilian Amazon.",
    "text": "Anatomy of a land grab: the law, likes, and legislator behind an Indigenous land invasion in Brazil The polished leather of Francisco “Torrinho” Torres’ shoes gleamed as he walked toward the lectern in the plenary chamber of the Pará state legislature in the Brazilian Amazon. The 57-year-old rancher-turned-politician moved unhurriedly as he prepared to deliver a speech that would set in motion a series of events leading to new invasions of the […]"
-  },
-  {
-   "source": "((o))eco",
-   "kind": "journalism",
-   "title": "Bolsonaro abriu caminho para o crime organizado dominar territórios da Amazônia",
-   "url": "https://oeco.org.br/analises/bolsonaro-abriu-caminho-para-o-crime-organizado-dominar-territorios-da-amazonia/",
-   "date": "2026-10-19",
-   "brief": "Estudo realizado em parceria com Ministério da Defesa mostra como medidas do governo Bolsonaro favoreceram criminosos na Amazônia; Lula reverteu a crise com resposta do Estado",
-   "text": "Bolsonaro abriu caminho para o crime organizado dominar territórios da Amazônia Estudo realizado em parceria com Ministério da Defesa mostra como medidas do governo Bolsonaro favoreceram criminosos na Amazônia; Lula reverteu a crise com resposta do Estado"
   },
   {
    "source": "Amazon Watch",
